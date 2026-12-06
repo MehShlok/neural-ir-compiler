@@ -16,12 +16,9 @@ def fixture(title, bound, py, java, out, joins):
     }, joins
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--java", default="java")
-    args = parser.parse_args()
+def branch_suite():
     # Each expected join identifies whether each edge should reuse its incoming value.
-    suite = [
+    return [
         fixture("guarded copy then use", "1", "if n > 0:\n    a = b\nb = a * 2",
                 "if (n > 0) a=b; b=a*2;", "b", [("a", False, True)]),
         fixture("distinct assignments", "1", "if n < 2:\n    a = b + n\nelse:\n    a = b - n",
@@ -34,6 +31,13 @@ def main():
                 "if(i>=1){if(a!=b){a=b+i;}else{b=a*2;}}else{b=a;}", "a-b",
                 [("a", False, True), ("b", True, False), ("a", False, True), ("b", False, False)]),
     ]
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--java", default="java")
+    args = parser.parse_args()
+    suite = branch_suite()
     rule, model = fit_transfer(), Arithmetic()
     # Freeze training before obtaining any native outputs.
     expected = oracle([program for _, program, _ in suite], args.java)

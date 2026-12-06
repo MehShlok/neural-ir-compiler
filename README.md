@@ -97,3 +97,9 @@ Run the held-out branch experiment with the same Python and Java setup.
     python -m neural_ir.check_conditional_joins
 
 Both frontends support integer comparisons and nested assignments inside the counted loop. Each arm starts with the incoming variable definitions. When the arms produce different definitions for a name, the compiler records the two incoming edges of a join and emits a move on each path. An omitted else reuses the incoming definition. The fitted straight-line dependency rule is reused inside the arms; the compiler supplies comparison semantics, branch traversal and merging. The evaluator checks the join wiring, native outputs and always-true, always-false and inverted-guard controls. [Conditional experiment results](outputs/conditional-joins.json)
+
+### Learning the incoming edges
+
+    python -m neural_ir.check_learned_joins
+
+A pairwise logistic ranker fits two features (identifier equality and relative write position) from statically labeled synthetic straight-line assignments. At each join it chooses the incoming definition separately on each supplied predecessor path. Predicted edges feed code generation directly. Scope, candidate histories, join locations and the branch condition are supplied by the compiler. The benchmark compares the selector to exact reaching definitions and native execution across seven program shapes, their renamed variants and both languages. It includes equal-value overwrites where output equality can hide a wrong edge. [Measurements and control errors](outputs/learned-joins.json)

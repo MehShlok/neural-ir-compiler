@@ -70,7 +70,7 @@ class CompiledRegion:
     joins: tuple
 
 
-def compile_region(source, language, model, *, rule=None, drop=(), selection="guard"):
+def compile_region(source, language, model, *, rule=None, drop=(), selection="guard", selector=None):
     require(language in ("Python", "Java"))
     require(selection in ("guard", "true", "false", "invert"))
     parse = python_region if language == "Python" else java_region
@@ -121,7 +121,7 @@ def compile_region(source, language, model, *, rule=None, drop=(), selection="gu
         serial += 1
         return f"body{serial}"
 
-    def emit_statements(statements, indent):
+    def emit_statements(statements, indent, history):
         nonlocal env
         if not statements:
             lines.append(indent + "pass")
@@ -130,6 +130,7 @@ def compile_region(source, language, model, *, rule=None, drop=(), selection="gu
                 key, expr = stmt
                 value = emit(expr)
                 env[key] = fresh()
+                history.append((key, env[key]))
                 lines.append(f"{indent}{env[key]} = {value}")
                 continue
             op, left, right = stmt.guard
@@ -140,28 +141,36 @@ def compile_region(source, language, model, *, rule=None, drop=(), selection="gu
                 guard = str(selection == "true")
             incoming = env.copy()
             lines.append(f"{indent}if {guard}:")
-            emit_statements(stmt.yes, indent + "    ")
+            true_path = history.copy()
+            emit_statements(stmt.yes, indent + "    ", true_path)
             yes = env.copy()
             split = len(lines)
             env = incoming.copy()
             lines.append(indent + "else:")
-            emit_statements(stmt.no, indent + "    ")
+            false_path = history.copy()
+            emit_statements(stmt.no, indent + "    ", false_path)
             no = env.copy()
             env = {}
             true_moves = []
+            touched = written_names(stmt.yes) | written_names(stmt.no)
             for key in sorted(yes.keys() & no.keys()):
-                if yes[key] == no[key]:
+                if key not in touched:
                     env[key] = yes[key]
                     continue
                 merged = fresh()
-                true_moves.append(f"{indent}    {merged} = {yes[key]}")
-                lines.append(f"{indent}    {merged} = {no[key]}")
-                joins.append(dict(variable=key, result=merged, on_true=yes[key], on_false=no[key],
+                # Candidate histories include other names and overwritten definitions.
+                # The learned path never consults the reference reaching definitions.
+                yes_edge = yes[key] if selector is None else selector(key, true_path)
+                no_edge = no[key] if selector is None else selector(key, false_path)
+                true_moves.append(f"{indent}    {merged} = {yes_edge}")
+                lines.append(f"{indent}    {merged} = {no_edge}")
+                joins.append(dict(variable=key, result=merged, on_true=yes_edge, on_false=no_edge,
                                   incoming=incoming.get(key)))
+                history.append((key, merged))
                 env[key] = merged
             lines[split:split] = true_moves
 
-    emit_statements(updates, "        ")
+    emit_statements(updates, "        ", list(env.items()))
     lines.extend(f"        {outer[key]} = {env[key]}" for key in state)
     env = outer
     lines.append(f"    return {emit(output)}")

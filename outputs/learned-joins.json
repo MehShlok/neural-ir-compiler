@@ -1,0 +1,2553 @@
+{
+  "training_examples_per_seed": 400,
+  "training_branches": 0,
+  "inputs": [
+    -5,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    5,
+    9
+  ],
+  "parameters": {
+    "fit_7": [
+      11.382004597659016,
+      11.2879532168437
+    ],
+    "fit_17": [
+      11.09934958360689,
+      11.570290920819938
+    ],
+    "fit_29": [
+      11.45092512212462,
+      11.713228334827603
+    ],
+    "reverse_recency": [
+      11.382004597659016,
+      -11.2879532168437
+    ]
+  },
+  "summary": {
+    "fit_7": {
+      "edges": 96,
+      "wrong_edges": 0,
+      "correct_outputs": 252,
+      "outputs": 252
+    },
+    "fit_17": {
+      "edges": 96,
+      "wrong_edges": 0,
+      "correct_outputs": 252,
+      "outputs": 252
+    },
+    "fit_29": {
+      "edges": 96,
+      "wrong_edges": 0,
+      "correct_outputs": 252,
+      "outputs": 252
+    },
+    "reverse_recency": {
+      "edges": 96,
+      "wrong_edges": 56,
+      "correct_outputs": 120,
+      "outputs": 252
+    }
+  },
+  "results": [
+    {
+      "program": "guarded copy then use",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "correct": 9
+    },
+    {
+      "program": "guarded copy then use",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "correct": 9
+    },
+    {
+      "program": "guarded copy then use",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "correct": 9
+    },
+    {
+      "program": "guarded copy then use",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "correct": 4
+    },
+    {
+      "program": "guarded copy then use",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "correct": 9
+    },
+    {
+      "program": "guarded copy then use",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "correct": 9
+    },
+    {
+      "program": "guarded copy then use",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "correct": 9
+    },
+    {
+      "program": "guarded copy then use",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "correct": 4
+    },
+    {
+      "program": "guarded copy then use / renamed",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "correct": 9
+    },
+    {
+      "program": "guarded copy then use / renamed",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "correct": 9
+    },
+    {
+      "program": "guarded copy then use / renamed",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "correct": 9
+    },
+    {
+      "program": "guarded copy then use / renamed",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "correct": 4
+    },
+    {
+      "program": "guarded copy then use / renamed",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "correct": 9
+    },
+    {
+      "program": "guarded copy then use / renamed",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "correct": 9
+    },
+    {
+      "program": "guarded copy then use / renamed",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "correct": 9
+    },
+    {
+      "program": "guarded copy then use / renamed",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "correct": 4
+    },
+    {
+      "program": "distinct assignments",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct assignments",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct assignments",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct assignments",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "a",
+          "arm": "on_false",
+          "reference": "body2",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 0
+    },
+    {
+      "program": "distinct assignments",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct assignments",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct assignments",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct assignments",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "a",
+          "arm": "on_false",
+          "reference": "body2",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 0
+    },
+    {
+      "program": "distinct assignments / renamed",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct assignments / renamed",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct assignments / renamed",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct assignments / renamed",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "leftSum",
+          "arm": "on_false",
+          "reference": "body2",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 0
+    },
+    {
+      "program": "distinct assignments / renamed",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct assignments / renamed",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct assignments / renamed",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct assignments / renamed",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "leftSum",
+          "arm": "on_false",
+          "reference": "body2",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 0
+    },
+    {
+      "program": "different branch targets",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "correct": 9
+    },
+    {
+      "program": "different branch targets",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "correct": 9
+    },
+    {
+      "program": "different branch targets",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "correct": 9
+    },
+    {
+      "program": "different branch targets",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 4,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_false",
+          "reference": "body2",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "b",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry1"
+        }
+      ],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "correct": 4
+    },
+    {
+      "program": "different branch targets",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "correct": 9
+    },
+    {
+      "program": "different branch targets",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "correct": 9
+    },
+    {
+      "program": "different branch targets",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "correct": 9
+    },
+    {
+      "program": "different branch targets",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 4,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_false",
+          "reference": "body2",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "b",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry1"
+        }
+      ],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "correct": 4
+    },
+    {
+      "program": "different branch targets / renamed",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "correct": 9
+    },
+    {
+      "program": "different branch targets / renamed",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "correct": 9
+    },
+    {
+      "program": "different branch targets / renamed",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "correct": 9
+    },
+    {
+      "program": "different branch targets / renamed",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 4,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_false",
+          "reference": "body2",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "rightSum",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry1"
+        }
+      ],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "correct": 4
+    },
+    {
+      "program": "different branch targets / renamed",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "correct": 9
+    },
+    {
+      "program": "different branch targets / renamed",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "correct": 9
+    },
+    {
+      "program": "different branch targets / renamed",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "correct": 9
+    },
+    {
+      "program": "different branch targets / renamed",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 4,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_false",
+          "reference": "body2",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "rightSum",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry1"
+        }
+      ],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "correct": 4
+    },
+    {
+      "program": "sequential writes in one arm",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "correct": 9
+    },
+    {
+      "program": "sequential writes in one arm",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "correct": 9
+    },
+    {
+      "program": "sequential writes in one arm",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "correct": 9
+    },
+    {
+      "program": "sequential writes in one arm",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 4,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "b",
+          "arm": "on_true",
+          "reference": "body2",
+          "predicted": "carry1"
+        }
+      ],
+      "outputs": [
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31
+      ],
+      "correct": 5
+    },
+    {
+      "program": "sequential writes in one arm",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "correct": 9
+    },
+    {
+      "program": "sequential writes in one arm",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "correct": 9
+    },
+    {
+      "program": "sequential writes in one arm",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "correct": 9
+    },
+    {
+      "program": "sequential writes in one arm",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 4,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "b",
+          "arm": "on_true",
+          "reference": "body2",
+          "predicted": "carry1"
+        }
+      ],
+      "outputs": [
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31
+      ],
+      "correct": 5
+    },
+    {
+      "program": "sequential writes in one arm / renamed",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "correct": 9
+    },
+    {
+      "program": "sequential writes in one arm / renamed",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "correct": 9
+    },
+    {
+      "program": "sequential writes in one arm / renamed",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "correct": 9
+    },
+    {
+      "program": "sequential writes in one arm / renamed",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 4,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "rightSum",
+          "arm": "on_true",
+          "reference": "body2",
+          "predicted": "carry1"
+        }
+      ],
+      "outputs": [
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31
+      ],
+      "correct": 5
+    },
+    {
+      "program": "sequential writes in one arm / renamed",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "correct": 9
+    },
+    {
+      "program": "sequential writes in one arm / renamed",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "correct": 9
+    },
+    {
+      "program": "sequential writes in one arm / renamed",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 4,
+      "wrong_edges": [],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "correct": 9
+    },
+    {
+      "program": "sequential writes in one arm / renamed",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 4,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "rightSum",
+          "arm": "on_true",
+          "reference": "body2",
+          "predicted": "carry1"
+        }
+      ],
+      "outputs": [
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31,
+        31
+      ],
+      "correct": 5
+    },
+    {
+      "program": "nested joins",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 8,
+      "wrong_edges": [],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "correct": 9
+    },
+    {
+      "program": "nested joins",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 8,
+      "wrong_edges": [],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "correct": 9
+    },
+    {
+      "program": "nested joins",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 8,
+      "wrong_edges": [],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "correct": 9
+    },
+    {
+      "program": "nested joins",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 8,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "b",
+          "arm": "on_false",
+          "reference": "body2",
+          "predicted": "carry1"
+        },
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body3",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "b",
+          "arm": "on_true",
+          "reference": "body4",
+          "predicted": "carry1"
+        },
+        {
+          "variable": "b",
+          "arm": "on_false",
+          "reference": "body5",
+          "predicted": "carry1"
+        }
+      ],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ],
+      "correct": 4
+    },
+    {
+      "program": "nested joins",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 8,
+      "wrong_edges": [],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "correct": 9
+    },
+    {
+      "program": "nested joins",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 8,
+      "wrong_edges": [],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "correct": 9
+    },
+    {
+      "program": "nested joins",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 8,
+      "wrong_edges": [],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "correct": 9
+    },
+    {
+      "program": "nested joins",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 8,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "b",
+          "arm": "on_false",
+          "reference": "body2",
+          "predicted": "carry1"
+        },
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body3",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "b",
+          "arm": "on_true",
+          "reference": "body4",
+          "predicted": "carry1"
+        },
+        {
+          "variable": "b",
+          "arm": "on_false",
+          "reference": "body5",
+          "predicted": "carry1"
+        }
+      ],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ],
+      "correct": 4
+    },
+    {
+      "program": "nested joins / renamed",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 8,
+      "wrong_edges": [],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "correct": 9
+    },
+    {
+      "program": "nested joins / renamed",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 8,
+      "wrong_edges": [],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "correct": 9
+    },
+    {
+      "program": "nested joins / renamed",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 8,
+      "wrong_edges": [],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "correct": 9
+    },
+    {
+      "program": "nested joins / renamed",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 8,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "rightSum",
+          "arm": "on_false",
+          "reference": "body2",
+          "predicted": "carry1"
+        },
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body3",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "rightSum",
+          "arm": "on_true",
+          "reference": "body4",
+          "predicted": "carry1"
+        },
+        {
+          "variable": "rightSum",
+          "arm": "on_false",
+          "reference": "body5",
+          "predicted": "carry1"
+        }
+      ],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ],
+      "correct": 4
+    },
+    {
+      "program": "nested joins / renamed",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 8,
+      "wrong_edges": [],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "correct": 9
+    },
+    {
+      "program": "nested joins / renamed",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 8,
+      "wrong_edges": [],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "correct": 9
+    },
+    {
+      "program": "nested joins / renamed",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 8,
+      "wrong_edges": [],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "correct": 9
+    },
+    {
+      "program": "nested joins / renamed",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 8,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body1",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "rightSum",
+          "arm": "on_false",
+          "reference": "body2",
+          "predicted": "carry1"
+        },
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body3",
+          "predicted": "carry0"
+        },
+        {
+          "variable": "rightSum",
+          "arm": "on_true",
+          "reference": "body4",
+          "predicted": "carry1"
+        },
+        {
+          "variable": "rightSum",
+          "arm": "on_false",
+          "reference": "body5",
+          "predicted": "carry1"
+        }
+      ],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4,
+        -4
+      ],
+      "correct": 4
+    },
+    {
+      "program": "same-number overwrite",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body2",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body2",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite / renamed",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite / renamed",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite / renamed",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite / renamed",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body2",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite / renamed",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite / renamed",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite / renamed",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "same-number overwrite / renamed",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body2",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct-number overwrite",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        9,
+        10,
+        12,
+        16
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct-number overwrite",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        9,
+        10,
+        12,
+        16
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct-number overwrite",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        9,
+        10,
+        12,
+        16
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct-number overwrite",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body2",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 4
+    },
+    {
+      "program": "distinct-number overwrite",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        9,
+        10,
+        12,
+        16
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct-number overwrite",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        9,
+        10,
+        12,
+        16
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct-number overwrite",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        9,
+        10,
+        12,
+        16
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct-number overwrite",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "a",
+          "arm": "on_true",
+          "reference": "body2",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 4
+    },
+    {
+      "program": "distinct-number overwrite / renamed",
+      "language": "Python",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        9,
+        10,
+        12,
+        16
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct-number overwrite / renamed",
+      "language": "Python",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        9,
+        10,
+        12,
+        16
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct-number overwrite / renamed",
+      "language": "Python",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        9,
+        10,
+        12,
+        16
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct-number overwrite / renamed",
+      "language": "Python",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body2",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 4
+    },
+    {
+      "program": "distinct-number overwrite / renamed",
+      "language": "Java",
+      "method": "fit_7",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        9,
+        10,
+        12,
+        16
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct-number overwrite / renamed",
+      "language": "Java",
+      "method": "fit_17",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        9,
+        10,
+        12,
+        16
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct-number overwrite / renamed",
+      "language": "Java",
+      "method": "fit_29",
+      "edges": 2,
+      "wrong_edges": [],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        8,
+        9,
+        10,
+        12,
+        16
+      ],
+      "correct": 9
+    },
+    {
+      "program": "distinct-number overwrite / renamed",
+      "language": "Java",
+      "method": "reverse_recency",
+      "edges": 2,
+      "wrong_edges": [
+        {
+          "variable": "leftSum",
+          "arm": "on_true",
+          "reference": "body2",
+          "predicted": "carry0"
+        }
+      ],
+      "outputs": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "correct": 4
+    }
+  ]
+}
