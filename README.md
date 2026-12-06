@@ -59,3 +59,14 @@ Train from the bundled source-derived counts with Python and PyTorch, then run t
     python -m neural_ir.check_geometric_execution
 
 The trainer can rebuild the counts with --rebuild-counts after running the two source miners. It exports docs/weights.js and outputs/geometric-fit.json. The fit uses a form-balanced lower-decile loss on negated observed index shifts, with penalties for start drift and distance from the plane. The release checks three seeds, omission of each inclusive Java evidence file, native execution, a vector displacement, and removal of the learned spelling signal.
+
+## Continual-learning experiments
+
+Run the controlled operator benchmark with Python, NumPy, Node.js, and a Java runtime supporting source-file mode. Run the loop retention comparison with PyTorch as well. Both commands accept an optional --java path.
+
+    python -m neural_ir.continual_methods
+    python -m neural_ir.projected_endpoints
+
+The first benchmark learns a masked operator from generated helper definitions in Python, Java, JavaScript and SQLite. It scores previously seen helper names on seven native execution inputs. All neural arms use the same frozen nonlinear features and update a linear readout. Replay keeps a reservoir of name/operator pairs. Projection stores a basis of old feature directions and fits the new batch in their orthogonal complement. Merging sums independently fitted readout updates, and the editing baseline applies one rank-one update per definition. The lookup control stores each observed binding. Results at each language stage are in [the four-language measurements](outputs/continual-methods.json).
+
+The second experiment uses the original unpaired index observations. It compares updating only the final neural layer with projecting those same updates to preserve its previous outputs for the two Java spellings. See [the native endpoint measurements](outputs/projected-endpoints.json).
