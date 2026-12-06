@@ -6,3 +6,4 @@ authors:
 type: software
 repository-code: 'https://github.com/MehShlok/neural-ir-compiler'
 license-url: 'https://github.com/MehShlok/neural-ir-compiler/blob/main/LICENSE'
+license: Apache-2.0
