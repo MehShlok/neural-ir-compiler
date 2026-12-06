@@ -1,9 +1,9 @@
 # Neural Compiler Prototype
 ```
-This is my weekend project **[UNDER CONSTRUCTION]** which I've finally got some time to pursue. It's a Polyglot Neural IR Compiler: an end-to-end neural compiler that maps source code from multiple languages into one shared, continuous, executable representation. Continual learning is how I want to extend that representation as new languages arrive.
+This is my weekend project which I've finally got some time to pursue. It's a Polyglot Neural IR Compiler: an end-to-end neural compiler that maps source code from multiple languages into one shared, continuous, executable representation. Continual learning is how I want to extend that representation as new languages arrive.
 ```
 
-A first narrow slice of the Python/Java shared Neural IR project. [Try the live loop explorer](https://mehshlok.github.io/neural-ir-compiler/).
+**[UNDER CONSTRUCTION]** A first narrow slice of the Python/Java shared Neural IR project. [Try the live loop explorer](https://mehshlok.github.io/neural-ir-compiler/).
 
 ## What is here
 
