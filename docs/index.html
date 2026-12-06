@@ -1,19 +1,17 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Neural IR · Loop explorer</title><link rel="stylesheet" href="style.css"></head>
-<body><main>
-<header><strong>Neural IR</strong><span>Compiler prototype</span></header>
-<h1>Two loops, one interpreter.</h1>
-<p>Edit a Python loop and a Java loop to see how each becomes an executable sequence of operations. Both use the same input <code>n</code>.</p>
-<form id="demo">
-<div class="editors"><label>Python<textarea id="python" spellcheck="false" rows="5">for i in range(1, n + 1):
-    print(i)</textarea></label>
-<label>Java<textarea id="java" spellcheck="false" rows="5">for (int i = 1; i &lt;= n; i++) {
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Neural IR · Endpoint manifold</title><link rel="stylesheet" href="style.css"></head><body><main>
+<header><strong>Neural IR</strong><span>Geometric compiler prototype</span></header>
+<h1>Two loops, one learned space.</h1>
+<p>Edit either loop to see where its encoder places it on the endpoint plane. The interpreter reads a four-dimensional vector and runs the loop for input <code>n</code>.</p>
+<form id="demo"><div class="editors"><label>Python<textarea id="python" spellcheck="false" rows="5">for i in range(1, n + 1):
+    print(i)</textarea></label><label>Java<textarea id="java" spellcheck="false" rows="5">for (int i = 1; i &lt;= n; i++) {
     System.out.println(i);
-}</textarea></label></div>
-<div class="controls"><label>Input n <input id="bound" type="number" value="10" required step="1" min="-1000000" max="1000000"></label><button>Run both loops</button></div>
-</form>
+}</textarea></label></div><div class="controls"><label>Input n <input id="bound" type="number" value="10" required step="1" min="-1000000" max="1000000"></label><button>Run both loops</button><button type="button" id="compare">Try an off-by-one edit</button></div></form>
+<section class="plane"><div class="plot-heading"><h2>Endpoint manifold</h2><span>4D vectors · 2D projection</span></div>
+<canvas id="cloud" width="900" height="300" role="img" aria-label="Python and Java vectors projected onto the learned start and endpoint directions"></canvas>
+<p class="key"><span>○ Python</span><span>◆ Java</span><span>+ Intervention</span></p>
+<p>Faint marks show encoded example loops. Large marks show your last run. The horizontal coordinate sets the starting counter. The vertical coordinate sets the exclusive endpoint relative to n.</p>
+<label for="move">Move the Java vector along the endpoint axis</label><div class="controls"><input id="move" type="range" min="-3" max="3" value="0" step="1"><output id="distance" for="move">0 steps</output></div><p id="intervention" aria-live="polite"></p></section>
 <section aria-live="polite"><h2 id="status">Execution</h2><div class="editors" id="results"></div></section>
-<details><summary>How does it work?</summary><p>The browser adapter reads ascending integer loops that print their counter. Use a literal start and an endpoint of n plus or minus an optional integer. Try changing Java’s ≤ comparison (written &lt;=) to &lt; and run again.</p><p>The adapter uses three offsets estimated from indexing examples in Python and Java library source. It converts each endpoint to an exclusive stop. A small interpreter then initializes, compares, prints, increments and repeats. The neural encoder experiments are separate from this executable model.</p></details>
-<footer>Neural IR project contributors</footer>
-</main><script src="engine.js"></script><script src="app.js"></script></body></html>
+<details><summary>What did the network learn?</summary><p>A parser extracts the endpoint spelling, literal start and written offset. A trained character network embeds the spelling in four dimensions. Training uses indexing and allocation expressions from unpaired Python and Java library source. Two fitted directions insert numeric literals into the vector and read the coordinates back.</p><p>The indexing assumption, two-dimensional plane and ascending print-loop interpreter are supplied by design. Learning determines where each spelling lands. The interpreter rounds the two projected coordinates to integers. Moving the slider runs a displaced vector with the same source and input.</p><p>Use a counted loop with a literal start, an endpoint of n plus an optional signed integer, and a body that prints the counter. <a href="https://github.com/MehShlok/neural-ir-compiler/blob/main/neural_ir/geometric_model.py">Training code</a> · <a href="https://github.com/MehShlok/neural-ir-compiler/blob/main/outputs/geometric-fit.json">Fit results</a></p></details>
+<footer>Neural IR project contributors</footer></main><script src="weights.js"></script><script src="engine.js"></script><script src="plane.js"></script><script src="app.js"></script></body></html>

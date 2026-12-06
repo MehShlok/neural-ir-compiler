@@ -49,4 +49,13 @@ The original project material is distributed under the [Apache License 2.0](LICE
 
 ## Browser demo
 
-Open [the loop explorer](docs/index.html) in a browser to edit and compare two counted loops. GitHub Pages can serve the docs directory directly.
+The [live geometric demo](https://mehshlok.github.io/neural-ir-compiler/) runs the exported neural weights locally in the browser. Choose **Try an off-by-one edit**, then move the Java vector by +1 step. The output changes while the source stays fixed. Open docs/index.html for offline use.
+
+The browser model is separate from the earlier paired recurrent baseline. A parser extracts three endpoint spellings and two numeric literals. A character MLP (35 inputs, 16 tanh units, 4 latent coordinates) learns from unpaired source-index counts. Two fitted orthonormal directions carry the start and written endpoint shift. The executor receives only the latent vector and the runtime input. It projects, rounds, and executes a fixed ascending print loop. The manifold plot projects real model encodings. Its planar structure and coordinate meanings are architectural priors. Only three spellings are supported.
+
+Train from the bundled source-derived counts with Python and PyTorch, then run the native differential check with Node and a JDK supporting Java source-file mode (optionally pass --jdk-bin).
+
+    python -m neural_ir.geometric_model
+    python -m neural_ir.check_geometric_execution
+
+The trainer can rebuild the counts with --rebuild-counts after running the two source miners. It exports docs/weights.js and outputs/geometric-fit.json. The fit uses a form-balanced lower-decile loss on negated observed index shifts, with penalties for start drift and distance from the plane. The release checks three seeds, omission of each inclusive Java evidence file, native execution, a vector displacement, and removal of the learned spelling signal.
