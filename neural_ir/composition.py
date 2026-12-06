@@ -29,27 +29,27 @@ def py_assign(s):
     return s.targets[0].id, py_expr(s.value)
 
 
-def python_parts(source):
+def python_region(source):
     nodes = ast.parse(source).body
-    require(len(nodes)==3)
-    init, loop, output = nodes
+    require(len(nodes)>=2)
+    initializers, loop, output = nodes[:-2], nodes[-2], nodes[-1]
     require(isinstance(loop, ast.For) and isinstance(loop.target, ast.Name) and not loop.orelse)
     r = loop.iter
     require(isinstance(r,ast.Call) and isinstance(r.func,ast.Name) and r.func.id=="range" and len(r.args)==2 and not r.keywords)
     require(isinstance(output,ast.Expr) and isinstance(output.value,ast.Call))
     call = output.value
     require(isinstance(call.func,ast.Name) and call.func.id=="print" and len(call.args)==1 and not call.keywords)
-    return (py_assign(init), loop.target.id, py_expr(r.args[0]), py_expr(r.args[1]), "range",
+    return ([py_assign(s) for s in initializers], loop.target.id, py_expr(r.args[0]), py_expr(r.args[1]), "range",
             [py_assign(s) for s in loop.body], py_expr(call.args[0]))
 
 
-def java_parts(source):
+def java_region(source):
     import javalang
     from javalang import tree as j
     # Snippets are the body of a void method taking one int named n.
     unit = javalang.parse.parse("class C {static void f(int n){\n"+source+"\n}}")
     body = unit.types[0].methods[0].body
-    require(len(body)==3)
+    require(len(body)>=2)
 
     def expr(e):
         require(not getattr(e,"selectors",None) and not getattr(e,"postfix_operators",None))
@@ -71,7 +71,7 @@ def java_parts(source):
         require(not d.dimensions)
         return d.name,expr(d.initializer)
 
-    init,loop,out=body
+    initializers,loop,out=body[:-2],body[-2],body[-1]
     require(isinstance(loop,j.ForStatement) and isinstance(loop.control,j.ForControl) and isinstance(loop.body,j.BlockStatement))
     ctl=loop.control
     index,start=declaration(ctl.init)
@@ -80,7 +80,9 @@ def java_parts(source):
     require(len(ctl.update)==1 and isinstance(ctl.update[0],j.MemberReference) and
             ctl.update[0].member==index and ctl.update[0].postfix_operators==["++"] and not ctl.update[0].qualifier)
     updates=[]
-    declared={index,"n",declaration(init)[0]}
+    initial=[declaration(s) for s in initializers]
+    declared={index,"n",*(key for key,_ in initial)}
+    require(len(declared)==len(initial)+2)
     for stmt in loop.body.statements:
         if isinstance(stmt,j.LocalVariableDeclaration):
             key,value=declaration(stmt)
@@ -97,7 +99,7 @@ def java_parts(source):
     require(isinstance(out,j.StatementExpression) and isinstance(out.expression,j.MethodInvocation))
     call=out.expression
     require(call.member=="println" and call.qualifier=="System.out" and len(call.arguments)==1 and not call.selectors)
-    return declaration(init), index,start,expr(cond.operandr),cond.operator,updates,expr(call.arguments[0])
+    return initial, index,start,expr(cond.operandr),cond.operator,updates,expr(call.arguments[0])
 
 
 @dataclass(frozen=True)
@@ -160,7 +162,9 @@ class Reduction:
 
 def lower(source,language,model):
     require(language in ("Python","Java"))
-    (acc,initial),index,start,stop,form,body,out=(python_parts if language=="Python" else java_parts)(source)
+    initializers,index,start,stop,form,body,out=(python_region if language=="Python" else java_region)(source)
+    require(len(initializers)==1)
+    acc,initial=initializers[0]
     require(len({acc,index,"n"})==3 and out==acc and all(k not in (index,"n") for k,_ in body))
     if language=="Python":
         require(all(k not in {"print","range"} for k in [acc,index,*[key for key,_ in body]]))

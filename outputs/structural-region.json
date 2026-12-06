@@ -1,0 +1,277 @@
+{
+  "rule_training": "straight-line symbolic substitution",
+  "observed_boolean_patterns": 12,
+  "inputs": [
+    -5,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    5,
+    9
+  ],
+  "cases": [
+    {
+      "name": "Sum of squares",
+      "state": [
+        "total"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 0
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 0
+        }
+      }
+    },
+    {
+      "name": "Sum of cubes",
+      "state": [
+        "total"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 0
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 0
+        }
+      }
+    },
+    {
+      "name": "Product of shifted counters",
+      "state": [
+        "total"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 0
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 0
+        }
+      }
+    },
+    {
+      "name": "Subtract squared differences",
+      "state": [
+        "total"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 0
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 0
+        }
+      }
+    },
+    {
+      "name": "Sum adjacent products",
+      "state": [
+        "total"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 0
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 0
+        }
+      }
+    },
+    {
+      "name": "Nested noncommutative update",
+      "state": [
+        "total"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 0
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 0
+        }
+      }
+    },
+    {
+      "name": "Carry plus runtime input",
+      "state": [
+        "total"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 0
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 0
+        }
+      }
+    },
+    {
+      "name": "Double through a temporary",
+      "state": [
+        "total"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 0
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 0
+        }
+      }
+    },
+    {
+      "name": "Fibonacci swap",
+      "state": [
+        "a",
+        "b"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 3
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 3
+        }
+      }
+    },
+    {
+      "name": "Three-stage delay",
+      "state": [
+        "a",
+        "b",
+        "c"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 4
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 4
+        }
+      }
+    },
+    {
+      "name": "Dead recurrence",
+      "state": [
+        "a"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 0
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 0
+        }
+      }
+    },
+    {
+      "name": "Zero carried values",
+      "state": [],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 0
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 0
+        }
+      }
+    },
+    {
+      "name": "Exit-only write",
+      "state": [
+        "last"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 0
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 0
+        }
+      }
+    },
+    {
+      "name": "Two live outputs",
+      "state": [
+        "a",
+        "b"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 4
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 4
+        }
+      }
+    },
+    {
+      "name": "Overwritten temporary",
+      "state": [
+        "a"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 0
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 0
+        }
+      }
+    },
+    {
+      "name": "Overflow distinguishes languages",
+      "state": [
+        "a"
+      ],
+      "languages": {
+        "Python": {
+          "exact": 9,
+          "one_slot_errors": 0,
+          "n2": 4294967296
+        },
+        "Java": {
+          "exact": 9,
+          "one_slot_errors": 0,
+          "n2": 0
+        }
+      }
+    }
+  ]
+}

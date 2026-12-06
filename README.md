@@ -81,3 +81,11 @@ The second experiment uses the original unpaired index observations. It compares
     python -m neural_ir.check_composition
 
 Use a CPython installation with Lib/test/decimaltestdata and a JDK with source-file mode on PATH, or pass --java followed by the executable path. This command refits the arithmetic models, generates the plans, and compares printed outputs against both native runtimes. It reuses the released endpoint model. The replay-free source-only arm fits the spelling readout to three CPython operator functions using explicit primitive names. The separately supervised arm uses small, exact integer equations from decTest to infer coefficients over a supplied bilinear basis and factorizes the coefficient matrix to obtain latent coordinates. Neither arithmetic fit includes loop programs. Both frontends share the source spellings for integer addition, subtraction and multiplication. The evaluated subset requires safe signed 32-bit arithmetic, one counted loop, one carried integer and one final print.
+
+## Inferring loop state
+
+Run the structural experiment with the same dependencies as the composition check.
+
+    python -m neural_ir.check_structural_region
+
+The experiment fits a local backwards dependency rule from generated straight-line assignments using symbolic substitution as the teacher. It applies the fitted rule repeatedly across a counted loop to infer which variables to carry. A deterministic dataflow analysis provides a matched baseline. A one-slot intervention tests whether the extra state affects outputs. The compiler emits a function for the Python runtime and applies Java int wrapping for Java arithmetic. It evaluates zero through three carried values, zero iterations, overwrites, and an overflow case against native Python and Java. The grammar, iteration boundary, fixed-point algorithm and language-specific number semantics are supplied. [Measurements](outputs/structural-region.json)

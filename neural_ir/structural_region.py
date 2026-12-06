@@ -1,0 +1,115 @@
+"""Infer loop-carried values by dependency closure and emit a backend function."""
+from dataclasses import dataclass
+from .composition import java_region, python_region, require
+from .composition_model import endpoint_delta
+from .dependency_induction import transfer
+
+
+def refs(expr):
+    if isinstance(expr, str):
+        return {expr}
+    if isinstance(expr, int):
+        return set()
+    return refs(expr[1]) | refs(expr[2])
+
+
+def infer_state(initial, index, updates, output, rule=None):
+    outer = {key for key, _ in initial}
+    written = {key for key, _ in updates}
+    live = refs(output)
+    require(live <= outer | {"n"}, "Output must be defined for zero iterations")
+    # Trace the required exit values backwards through one straight-line body.
+    # Repeat until dependencies carried from the previous iteration stabilize.
+    while True:
+        before = set(live)
+        for key, expression in reversed(updates):
+            if rule is not None:
+                before = transfer(rule, key, refs(expression), before)
+            elif key in before:
+                before.remove(key)
+                before.update(refs(expression))
+        require(before <= outer | {index, "n"}, "Read of an uninitialized value")
+        expanded = live | (before & outer)
+        if expanded == live:
+            break
+        live = expanded
+    return tuple(sorted(live & written & outer))
+
+
+def java_int(value):
+    return ((value + (1 << 31)) % (1 << 32)) - (1 << 31)
+
+
+@dataclass
+class CompiledRegion:
+    state: tuple
+    code: str
+    function: object
+
+
+def compile_region(source, language, model, *, rule=None, drop=()):
+    require(language in ("Python", "Java"))
+    parse = python_region if language == "Python" else java_region
+    initial, index, start, stop, form, updates, output = parse(source)
+    names = {key for key, _ in initial}
+    written = {key for key, _ in updates}
+    require(not ({index, "n", "print", "range"} & names))
+    require(not ({index, "n", "print", "range"} & written))
+    require(index not in ("n", "range", "print"))
+    if language == "Java":
+        require(not (refs(stop) & written), "Java bound must be loop-invariant")
+    state = infer_state(initial, index, updates, output, rule)
+    require(set(drop) <= set(state))
+    state = tuple(k for k in state if k not in drop)
+    # Allocate backend locals ourselves: no source identifiers enter generated text.
+    env = {"n": "arg"}
+    lines = ["def generated(arg):"]
+    vectors = []
+    def emit(expr):
+        if type(expr) is int:
+            if language == "Java":
+                require(-(1 << 31) <= expr < 1 << 31)
+            return str(expr)
+        if isinstance(expr, str):
+            require(expr in env, "Unbound operand")
+            return env[expr]
+        token, a, b = expr
+        vectors.append(model.vector(token))
+        op = len(vectors) - 1
+        return f"cast(apply(v[{op}], {emit(a)}, {emit(b)}))"
+    for j,(key,expr) in enumerate(initial):
+        value = emit(expr)
+        env[key] = f"init{j}"
+        lines.append(f"    {env[key]} = {value}")
+    lo,hi = emit(start),emit(stop)
+    lines.extend([f"    low = {lo}",f"    high = {hi} + {endpoint_delta(form)}",
+                  "    guard(low, high)", "    for counter in range(low, high):"])
+    for slot,key in enumerate(state):
+        local = f"carry{slot}"
+        lines.insert(-1,f"    {local} = {env[key]}")
+        env[key] = local
+    outer = dict(env)
+    env[index] = "counter"
+    for j,(key,expr) in enumerate(updates):
+        value = emit(expr)
+        env[key] = f"body{j}"
+        lines.append(f"        body{j} = {value}")
+    lines.extend(f"        {outer[key]} = {env[key]}" for key in state)
+    if not updates:
+        lines.append("        pass")
+    env = outer
+    lines.append(f"    return {emit(output)}")
+    code = "\n".join(lines)
+    def guard(lo, hi):
+        require(hi-lo <= 10000, "Iteration budget exceeded")
+        if language == "Java":
+            require(hi <= (1 << 31)-1, "Counter wrap-around outside finite loop subset")
+    scope = {"__builtins__": {}, "range": range, "guard": guard, "apply": model.evaluate,
+             "v": vectors, "cast": java_int if language=="Java" else int}
+    exec(compile(code,"<structured-region>","exec"),scope)
+    def run(n):
+        require(type(n) is int)
+        if language=="Java":
+            require(-(1 << 31) <= n < 1 << 31)
+        return scope["generated"](n)
+    return CompiledRegion(state, code, run)
