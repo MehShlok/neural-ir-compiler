@@ -1,6 +1,6 @@
 # Neural Compiler Prototype
 
-A first narrow slice of the Python/Java shared Neural IR project.
+A first narrow slice of the Python/Java shared Neural IR project. [Try the live loop explorer](https://mehshlok.github.io/neural-ir-compiler/).
 
 ## What is here
 
