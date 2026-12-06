@@ -1,0 +1,14 @@
+# Local environments and generated artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.env
+work/*
+!work/cross_rank.py
+!work/shared_encoder_probe.py
+!work/spellings_48.py
+!work/plot_rewrite_cases.py
+outputs/*.zip
+# Regenerate locally from the separately licensed Python and JDK sources.
+outputs/endpoint-index-evidence.json
+outputs/endpoint-allocation-evidence.json

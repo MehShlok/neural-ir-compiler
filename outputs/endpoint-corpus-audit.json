@@ -1,0 +1,12 @@
+{
+  "Python": {
+    "range_other_stop": 143,
+    "other": 1045,
+    "range_stop_plus_one": 12
+  },
+  "Java": {
+    "other": 631,
+    "condition_has_lt": 533,
+    "condition_has_le": 36
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "seed": 3,
+    "step": 600,
+    "header": 0,
+    "context": 2,
+    "gained": 2,
+    "lost": 0
+  },
+  {
+    "seed": 3,
+    "step": 2000,
+    "header": 0,
+    "context": 1,
+    "gained": 1,
+    "lost": 0
+  },
+  {
+    "seed": 3,
+    "step": 3000,
+    "header": 0,
+    "context": 2,
+    "gained": 2,
+    "lost": 0
+  },
+  {
+    "seed": 3,
+    "step": 4000,
+    "header": 0,
+    "context": 0,
+    "gained": 0,
+    "lost": 0
+  },
+  {
+    "seed": 13,
+    "step": 600,
+    "header": 0,
+    "context": 1,
+    "gained": 1,
+    "lost": 0
+  },
+  {
+    "seed": 13,
+    "step": 2000,
+    "header": 1,
+    "context": 4,
+    "gained": 4,
+    "lost": 1
+  },
+  {
+    "seed": 13,
+    "step": 3000,
+    "header": 2,
+    "context": 8,
+    "gained": 6,
+    "lost": 0
+  },
+  {
+    "seed": 13,
+    "step": 4000,
+    "header": 1,
+    "context": 9,
+    "gained": 8,
+    "lost": 0
+  },
+  {
+    "seed": 23,
+    "step": 600,
+    "header": 0,
+    "context": 1,
+    "gained": 1,
+    "lost": 0
+  },
+  {
+    "seed": 23,
+    "step": 2000,
+    "header": 0,
+    "context": 0,
+    "gained": 0,
+    "lost": 0
+  },
+  {
+    "seed": 23,
+    "step": 3000,
+    "header": 0,
+    "context": 0,
+    "gained": 0,
+    "lost": 0
+  },
+  {
+    "seed": 23,
+    "step": 4000,
+    "header": 0,
+    "context": 0,
+    "gained": 0,
+    "lost": 0
+  }
+]

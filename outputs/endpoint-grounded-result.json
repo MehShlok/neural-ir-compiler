@@ -1,0 +1,55 @@
+{
+  "origins": {
+    "range": 0,
+    "<": 0,
+    "<=": -1
+  },
+  "counts": {
+    "range": 19,
+    "<": 1755,
+    "<=": 6
+  },
+  "inclusive_files": [
+    2706,
+    4078,
+    6847,
+    8085,
+    11990
+  ],
+  "results": {
+    "original": {
+      "by_spelling": [
+        24,
+        24,
+        24
+      ],
+      "all_three": 24
+    },
+    "fresh": {
+      "by_spelling": [
+        24,
+        24,
+        24
+      ],
+      "all_three": 24
+    }
+  },
+  "swapped_control": {
+    "original": {
+      "by_spelling": [
+        0,
+        0,
+        0
+      ],
+      "all_three": 0
+    },
+    "fresh": {
+      "by_spelling": [
+        0,
+        0,
+        0
+      ],
+      "all_three": 0
+    }
+  }
+}

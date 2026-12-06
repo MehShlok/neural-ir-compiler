@@ -1,0 +1,2086 @@
+{
+  "corpus": [
+    {
+      "available": 1481,
+      "sampled": 1200,
+      "sha256": "029861ae95dfff62e581199e04fd8ec48fd5c3bc9d40bb5610000279a891d110"
+    },
+    {
+      "available": 10043,
+      "sampled": 1200,
+      "sha256": "8429b3ba862ff554c2f1ecba86476ee514627a429a7d81d9ecf00994424465ef"
+    }
+  ],
+  "runs": [
+    {
+      "method": "GeoWarP",
+      "seed": 3,
+      "correct": 26,
+      "both": 2,
+      "ties": 0,
+      "cases": [
+        {
+          "python": [
+            "for i in range(0, n):",
+            "for i in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < n; k++) {",
+            "for (int k = 0; k <= n; k++) {"
+          ],
+          "margins": [
+            -0.0020351335406303406,
+            0.008528526872396469
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, n):",
+            "for i in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < n; idx++) {",
+            "for (int idx = 1; idx <= n; idx++) {"
+          ],
+          "margins": [
+            -0.013319090008735657,
+            0.0286635160446167
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, size):",
+            "for i in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < size; pos++) {",
+            "for (int pos = 0; pos <= size; pos++) {"
+          ],
+          "margins": [
+            0.04136654734611511,
+            -0.004326224327087402
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, size):",
+            "for i in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < size; k++) {",
+            "for (int k = 1; k <= size; k++) {"
+          ],
+          "margins": [
+            -0.007282756268978119,
+            0.010112235322594643
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, limit):",
+            "for i in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < limit; idx++) {",
+            "for (int idx = 0; idx <= limit; idx++) {"
+          ],
+          "margins": [
+            0.01387631893157959,
+            0.0018029212951660156
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, limit):",
+            "for i in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < limit; pos++) {",
+            "for (int pos = 1; pos <= limit; pos++) {"
+          ],
+          "margins": [
+            -0.007725991308689117,
+            0.006426170468330383
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, length):",
+            "for i in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < length; k++) {",
+            "for (int k = 0; k <= length; k++) {"
+          ],
+          "margins": [
+            -0.0015855804085731506,
+            0.007183123379945755
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, length):",
+            "for i in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < length; idx++) {",
+            "for (int idx = 1; idx <= length; idx++) {"
+          ],
+          "margins": [
+            -0.04004150629043579,
+            0.0441485196352005
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, n):",
+            "for index in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < n; pos++) {",
+            "for (int pos = 0; pos <= n; pos++) {"
+          ],
+          "margins": [
+            0.0003444254398345947,
+            0.04555656015872955
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, n):",
+            "for index in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < n; k++) {",
+            "for (int k = 1; k <= n; k++) {"
+          ],
+          "margins": [
+            -0.018549516797065735,
+            0.019261127337813377
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, size):",
+            "for index in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < size; idx++) {",
+            "for (int idx = 0; idx <= size; idx++) {"
+          ],
+          "margins": [
+            -0.0014995187520980835,
+            0.018714040517807007
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, size):",
+            "for index in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < size; pos++) {",
+            "for (int pos = 1; pos <= size; pos++) {"
+          ],
+          "margins": [
+            -0.04053245857357979,
+            0.03967274725437164
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, limit):",
+            "for index in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < limit; k++) {",
+            "for (int k = 0; k <= limit; k++) {"
+          ],
+          "margins": [
+            -0.009833410382270813,
+            0.012661322951316833
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, limit):",
+            "for index in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < limit; idx++) {",
+            "for (int idx = 1; idx <= limit; idx++) {"
+          ],
+          "margins": [
+            -0.04719233885407448,
+            0.03745605796575546
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, length):",
+            "for index in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < length; pos++) {",
+            "for (int pos = 0; pos <= length; pos++) {"
+          ],
+          "margins": [
+            -0.033147603273391724,
+            0.06879794597625732
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, length):",
+            "for index in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < length; k++) {",
+            "for (int k = 1; k <= length; k++) {"
+          ],
+          "margins": [
+            -0.018925681710243225,
+            0.019308554008603096
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, n):",
+            "for counter in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < n; idx++) {",
+            "for (int idx = 0; idx <= n; idx++) {"
+          ],
+          "margins": [
+            -0.0017890483140945435,
+            0.02516581118106842
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, n):",
+            "for counter in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < n; pos++) {",
+            "for (int pos = 1; pos <= n; pos++) {"
+          ],
+          "margins": [
+            -0.04675496369600296,
+            0.05126231163740158
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, size):",
+            "for counter in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < size; k++) {",
+            "for (int k = 0; k <= size; k++) {"
+          ],
+          "margins": [
+            -0.006840549409389496,
+            0.011289466172456741
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, size):",
+            "for counter in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < size; idx++) {",
+            "for (int idx = 1; idx <= size; idx++) {"
+          ],
+          "margins": [
+            -0.036733753979206085,
+            0.03987119346857071
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, limit):",
+            "for counter in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < limit; pos++) {",
+            "for (int pos = 0; pos <= limit; pos++) {"
+          ],
+          "margins": [
+            -0.040751367807388306,
+            0.06345390528440475
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, limit):",
+            "for counter in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < limit; k++) {",
+            "for (int k = 1; k <= limit; k++) {"
+          ],
+          "margins": [
+            -0.014427848160266876,
+            0.013518201187252998
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, length):",
+            "for counter in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < length; idx++) {",
+            "for (int idx = 0; idx <= length; idx++) {"
+          ],
+          "margins": [
+            -0.0191744863986969,
+            0.039609454572200775
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, length):",
+            "for counter in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < length; pos++) {",
+            "for (int pos = 1; pos <= length; pos++) {"
+          ],
+          "margins": [
+            -0.04562459886074066,
+            0.04512019455432892
+          ]
+        }
+      ]
+    },
+    {
+      "method": "vec2vec",
+      "seed": 3,
+      "correct": 24,
+      "both": 0,
+      "ties": 0,
+      "cases": [
+        {
+          "python": [
+            "for i in range(0, n):",
+            "for i in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < n; k++) {",
+            "for (int k = 0; k <= n; k++) {"
+          ],
+          "margins": [
+            0.017894335091114044,
+            -0.015570946037769318
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, n):",
+            "for i in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < n; idx++) {",
+            "for (int idx = 1; idx <= n; idx++) {"
+          ],
+          "margins": [
+            0.04144395887851715,
+            -0.042908936738967896
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, size):",
+            "for i in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < size; pos++) {",
+            "for (int pos = 0; pos <= size; pos++) {"
+          ],
+          "margins": [
+            0.016048043966293335,
+            -0.019907444715499878
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, size):",
+            "for i in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < size; k++) {",
+            "for (int k = 1; k <= size; k++) {"
+          ],
+          "margins": [
+            0.011077597737312317,
+            -0.01111951470375061
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, limit):",
+            "for i in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < limit; idx++) {",
+            "for (int idx = 0; idx <= limit; idx++) {"
+          ],
+          "margins": [
+            0.02177262306213379,
+            -0.024639129638671875
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, limit):",
+            "for i in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < limit; pos++) {",
+            "for (int pos = 1; pos <= limit; pos++) {"
+          ],
+          "margins": [
+            0.03358488902449608,
+            -0.03268638625741005
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, length):",
+            "for i in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < length; k++) {",
+            "for (int k = 0; k <= length; k++) {"
+          ],
+          "margins": [
+            0.008044615387916565,
+            -0.007821306586265564
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, length):",
+            "for i in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < length; idx++) {",
+            "for (int idx = 1; idx <= length; idx++) {"
+          ],
+          "margins": [
+            0.04700182378292084,
+            -0.0443740040063858
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, n):",
+            "for index in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < n; pos++) {",
+            "for (int pos = 0; pos <= n; pos++) {"
+          ],
+          "margins": [
+            0.02999866008758545,
+            -0.022258907556533813
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, n):",
+            "for index in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < n; k++) {",
+            "for (int k = 1; k <= n; k++) {"
+          ],
+          "margins": [
+            0.012208372354507446,
+            -0.013062253594398499
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, size):",
+            "for index in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < size; idx++) {",
+            "for (int idx = 0; idx <= size; idx++) {"
+          ],
+          "margins": [
+            0.009817838668823242,
+            -0.011349141597747803
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, size):",
+            "for index in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < size; pos++) {",
+            "for (int pos = 1; pos <= size; pos++) {"
+          ],
+          "margins": [
+            0.04130643606185913,
+            -0.03842940926551819
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, limit):",
+            "for index in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < limit; k++) {",
+            "for (int k = 0; k <= limit; k++) {"
+          ],
+          "margins": [
+            0.006017275154590607,
+            -0.008068397641181946
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, limit):",
+            "for index in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < limit; idx++) {",
+            "for (int idx = 1; idx <= limit; idx++) {"
+          ],
+          "margins": [
+            0.04459060728549957,
+            -0.044564247131347656
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, length):",
+            "for index in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < length; pos++) {",
+            "for (int pos = 0; pos <= length; pos++) {"
+          ],
+          "margins": [
+            0.03457346558570862,
+            -0.0277215838432312
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, length):",
+            "for index in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < length; k++) {",
+            "for (int k = 1; k <= length; k++) {"
+          ],
+          "margins": [
+            0.006766915321350098,
+            -0.005820751190185547
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, n):",
+            "for counter in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < n; idx++) {",
+            "for (int idx = 0; idx <= n; idx++) {"
+          ],
+          "margins": [
+            0.017122328281402588,
+            -0.008428752422332764
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, n):",
+            "for counter in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < n; pos++) {",
+            "for (int pos = 1; pos <= n; pos++) {"
+          ],
+          "margins": [
+            0.04243169724941254,
+            -0.04652182757854462
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, size):",
+            "for counter in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < size; k++) {",
+            "for (int k = 0; k <= size; k++) {"
+          ],
+          "margins": [
+            0.007860809564590454,
+            -0.010010816156864166
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, size):",
+            "for counter in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < size; idx++) {",
+            "for (int idx = 1; idx <= size; idx++) {"
+          ],
+          "margins": [
+            0.04239283502101898,
+            -0.037251606583595276
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, limit):",
+            "for counter in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < limit; pos++) {",
+            "for (int pos = 0; pos <= limit; pos++) {"
+          ],
+          "margins": [
+            0.03642567992210388,
+            -0.03738245368003845
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, limit):",
+            "for counter in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < limit; k++) {",
+            "for (int k = 1; k <= limit; k++) {"
+          ],
+          "margins": [
+            0.006374537944793701,
+            -0.006055817008018494
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, length):",
+            "for counter in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < length; idx++) {",
+            "for (int idx = 0; idx <= length; idx++) {"
+          ],
+          "margins": [
+            0.02060869336128235,
+            -0.013829827308654785
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, length):",
+            "for counter in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < length; pos++) {",
+            "for (int pos = 1; pos <= length; pos++) {"
+          ],
+          "margins": [
+            0.03054078482091427,
+            -0.0320906937122345
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GeoWarP",
+      "seed": 13,
+      "correct": 25,
+      "both": 2,
+      "ties": 0,
+      "cases": [
+        {
+          "python": [
+            "for i in range(0, n):",
+            "for i in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < n; k++) {",
+            "for (int k = 0; k <= n; k++) {"
+          ],
+          "margins": [
+            -0.002548500895500183,
+            0.011679768562316895
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, n):",
+            "for i in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < n; idx++) {",
+            "for (int idx = 1; idx <= n; idx++) {"
+          ],
+          "margins": [
+            -0.03621070832014084,
+            0.050111282616853714
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, size):",
+            "for i in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < size; pos++) {",
+            "for (int pos = 0; pos <= size; pos++) {"
+          ],
+          "margins": [
+            0.000449448823928833,
+            0.03504049777984619
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, size):",
+            "for i in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < size; k++) {",
+            "for (int k = 1; k <= size; k++) {"
+          ],
+          "margins": [
+            -0.004469290375709534,
+            0.00550764799118042
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, limit):",
+            "for i in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < limit; idx++) {",
+            "for (int idx = 0; idx <= limit; idx++) {"
+          ],
+          "margins": [
+            -0.01829542964696884,
+            0.02651294320821762
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, limit):",
+            "for i in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < limit; pos++) {",
+            "for (int pos = 1; pos <= limit; pos++) {"
+          ],
+          "margins": [
+            -0.020224642008543015,
+            0.011086178943514824
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, length):",
+            "for i in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < length; k++) {",
+            "for (int k = 0; k <= length; k++) {"
+          ],
+          "margins": [
+            -0.0034469887614250183,
+            0.006623126566410065
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, length):",
+            "for i in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < length; idx++) {",
+            "for (int idx = 1; idx <= length; idx++) {"
+          ],
+          "margins": [
+            -0.01085580512881279,
+            0.00814037024974823
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, n):",
+            "for index in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < n; pos++) {",
+            "for (int pos = 0; pos <= n; pos++) {"
+          ],
+          "margins": [
+            0.018774479627609253,
+            0.03817720711231232
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, n):",
+            "for index in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < n; k++) {",
+            "for (int k = 1; k <= n; k++) {"
+          ],
+          "margins": [
+            -0.009941965341567993,
+            0.014477059245109558
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, size):",
+            "for index in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < size; idx++) {",
+            "for (int idx = 0; idx <= size; idx++) {"
+          ],
+          "margins": [
+            -0.006586834788322449,
+            0.031209178268909454
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, size):",
+            "for index in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < size; pos++) {",
+            "for (int pos = 1; pos <= size; pos++) {"
+          ],
+          "margins": [
+            -0.026613645255565643,
+            0.024651944637298584
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, limit):",
+            "for index in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < limit; k++) {",
+            "for (int k = 0; k <= limit; k++) {"
+          ],
+          "margins": [
+            -0.005122527480125427,
+            0.005723841488361359
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, limit):",
+            "for index in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < limit; idx++) {",
+            "for (int idx = 1; idx <= limit; idx++) {"
+          ],
+          "margins": [
+            -0.009419161826372147,
+            -0.005273103713989258
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, length):",
+            "for index in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < length; pos++) {",
+            "for (int pos = 0; pos <= length; pos++) {"
+          ],
+          "margins": [
+            -0.011630937457084656,
+            0.04169140011072159
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, length):",
+            "for index in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < length; k++) {",
+            "for (int k = 1; k <= length; k++) {"
+          ],
+          "margins": [
+            -0.006282329559326172,
+            0.0064792633056640625
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, n):",
+            "for counter in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < n; idx++) {",
+            "for (int idx = 0; idx <= n; idx++) {"
+          ],
+          "margins": [
+            -0.007906464859843254,
+            0.04565358906984329
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, n):",
+            "for counter in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < n; pos++) {",
+            "for (int pos = 1; pos <= n; pos++) {"
+          ],
+          "margins": [
+            -0.04287084937095642,
+            0.0558830127120018
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, size):",
+            "for counter in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < size; k++) {",
+            "for (int k = 0; k <= size; k++) {"
+          ],
+          "margins": [
+            -0.006607264280319214,
+            0.009671084582805634
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, size):",
+            "for counter in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < size; idx++) {",
+            "for (int idx = 1; idx <= size; idx++) {"
+          ],
+          "margins": [
+            -0.02360713854432106,
+            0.023348867893218994
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, limit):",
+            "for counter in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < limit; pos++) {",
+            "for (int pos = 0; pos <= limit; pos++) {"
+          ],
+          "margins": [
+            -0.03351229429244995,
+            0.04540400952100754
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, limit):",
+            "for counter in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < limit; k++) {",
+            "for (int k = 1; k <= limit; k++) {"
+          ],
+          "margins": [
+            -0.004985988140106201,
+            0.0033976323902606964
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, length):",
+            "for counter in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < length; idx++) {",
+            "for (int idx = 0; idx <= length; idx++) {"
+          ],
+          "margins": [
+            -0.016156774014234543,
+            0.034338243305683136
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, length):",
+            "for counter in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < length; pos++) {",
+            "for (int pos = 1; pos <= length; pos++) {"
+          ],
+          "margins": [
+            -0.0265033021569252,
+            0.023472407832741737
+          ]
+        }
+      ]
+    },
+    {
+      "method": "vec2vec",
+      "seed": 13,
+      "correct": 22,
+      "both": 0,
+      "ties": 0,
+      "cases": [
+        {
+          "python": [
+            "for i in range(0, n):",
+            "for i in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < n; k++) {",
+            "for (int k = 0; k <= n; k++) {"
+          ],
+          "margins": [
+            -0.016046598553657532,
+            0.005715012550354004
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, n):",
+            "for i in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < n; idx++) {",
+            "for (int idx = 1; idx <= n; idx++) {"
+          ],
+          "margins": [
+            -0.01561763882637024,
+            0.01616668701171875
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, size):",
+            "for i in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < size; pos++) {",
+            "for (int pos = 0; pos <= size; pos++) {"
+          ],
+          "margins": [
+            0.009721323847770691,
+            -0.00852765329182148
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, size):",
+            "for i in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < size; k++) {",
+            "for (int k = 1; k <= size; k++) {"
+          ],
+          "margins": [
+            0.0030274540185928345,
+            -0.006306707859039307
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, limit):",
+            "for i in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < limit; idx++) {",
+            "for (int idx = 0; idx <= limit; idx++) {"
+          ],
+          "margins": [
+            -0.007801860570907593,
+            0.0063063278794288635
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, limit):",
+            "for i in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < limit; pos++) {",
+            "for (int pos = 1; pos <= limit; pos++) {"
+          ],
+          "margins": [
+            -0.031081750988960266,
+            0.02615317702293396
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, length):",
+            "for i in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < length; k++) {",
+            "for (int k = 0; k <= length; k++) {"
+          ],
+          "margins": [
+            -0.0014952346682548523,
+            -0.00036694109439849854
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, length):",
+            "for i in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < length; idx++) {",
+            "for (int idx = 1; idx <= length; idx++) {"
+          ],
+          "margins": [
+            -0.010879755020141602,
+            0.004916191101074219
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, n):",
+            "for index in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < n; pos++) {",
+            "for (int pos = 0; pos <= n; pos++) {"
+          ],
+          "margins": [
+            -0.015306040644645691,
+            0.012933596968650818
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, n):",
+            "for index in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < n; k++) {",
+            "for (int k = 1; k <= n; k++) {"
+          ],
+          "margins": [
+            -3.5315752029418945e-05,
+            0.0035170316696166992
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, size):",
+            "for index in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < size; idx++) {",
+            "for (int idx = 0; idx <= size; idx++) {"
+          ],
+          "margins": [
+            0.007303174585103989,
+            -0.007529065012931824
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, size):",
+            "for index in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < size; pos++) {",
+            "for (int pos = 1; pos <= size; pos++) {"
+          ],
+          "margins": [
+            0.011195622384548187,
+            -0.011366136372089386
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, limit):",
+            "for index in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < limit; k++) {",
+            "for (int k = 0; k <= limit; k++) {"
+          ],
+          "margins": [
+            0.0011196732521057129,
+            -0.002844184637069702
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, limit):",
+            "for index in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < limit; idx++) {",
+            "for (int idx = 1; idx <= limit; idx++) {"
+          ],
+          "margins": [
+            -0.0065796151757240295,
+            0.006718844175338745
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, length):",
+            "for index in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < length; pos++) {",
+            "for (int pos = 0; pos <= length; pos++) {"
+          ],
+          "margins": [
+            -4.0203332901000977e-05,
+            -0.0023945271968841553
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, length):",
+            "for index in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < length; k++) {",
+            "for (int k = 1; k <= length; k++) {"
+          ],
+          "margins": [
+            0.00594744086265564,
+            -0.007426202297210693
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, n):",
+            "for counter in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < n; idx++) {",
+            "for (int idx = 0; idx <= n; idx++) {"
+          ],
+          "margins": [
+            -0.012955859303474426,
+            0.008807852864265442
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, n):",
+            "for counter in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < n; pos++) {",
+            "for (int pos = 1; pos <= n; pos++) {"
+          ],
+          "margins": [
+            -0.013875886797904968,
+            0.02275112271308899
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, size):",
+            "for counter in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < size; k++) {",
+            "for (int k = 0; k <= size; k++) {"
+          ],
+          "margins": [
+            0.0038549304008483887,
+            -0.005654811859130859
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, size):",
+            "for counter in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < size; idx++) {",
+            "for (int idx = 1; idx <= size; idx++) {"
+          ],
+          "margins": [
+            0.015557913109660149,
+            -0.014329187572002411
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, limit):",
+            "for counter in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < limit; pos++) {",
+            "for (int pos = 0; pos <= limit; pos++) {"
+          ],
+          "margins": [
+            -0.0015211701393127441,
+            0.0024652481079101562
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, limit):",
+            "for counter in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < limit; k++) {",
+            "for (int k = 1; k <= limit; k++) {"
+          ],
+          "margins": [
+            0.004629015922546387,
+            -0.004176914691925049
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, length):",
+            "for counter in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < length; idx++) {",
+            "for (int idx = 0; idx <= length; idx++) {"
+          ],
+          "margins": [
+            0.0031804293394088745,
+            -0.0048560649156570435
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, length):",
+            "for counter in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < length; pos++) {",
+            "for (int pos = 1; pos <= length; pos++) {"
+          ],
+          "margins": [
+            -0.01354268193244934,
+            0.015983551740646362
+          ]
+        }
+      ]
+    },
+    {
+      "method": "GeoWarP",
+      "seed": 23,
+      "correct": 22,
+      "both": 0,
+      "ties": 0,
+      "cases": [
+        {
+          "python": [
+            "for i in range(0, n):",
+            "for i in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < n; k++) {",
+            "for (int k = 0; k <= n; k++) {"
+          ],
+          "margins": [
+            0.011386707425117493,
+            -0.011866934597492218
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, n):",
+            "for i in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < n; idx++) {",
+            "for (int idx = 1; idx <= n; idx++) {"
+          ],
+          "margins": [
+            0.03429780155420303,
+            -0.03331318497657776
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, size):",
+            "for i in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < size; pos++) {",
+            "for (int pos = 0; pos <= size; pos++) {"
+          ],
+          "margins": [
+            0.011297658085823059,
+            -0.012821637094020844
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, size):",
+            "for i in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < size; k++) {",
+            "for (int k = 1; k <= size; k++) {"
+          ],
+          "margins": [
+            0.012192532420158386,
+            -0.008484810590744019
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, limit):",
+            "for i in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < limit; idx++) {",
+            "for (int idx = 0; idx <= limit; idx++) {"
+          ],
+          "margins": [
+            0.015689566731452942,
+            -0.01928546279668808
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, limit):",
+            "for i in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < limit; pos++) {",
+            "for (int pos = 1; pos <= limit; pos++) {"
+          ],
+          "margins": [
+            0.03251121938228607,
+            -0.02714020013809204
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, length):",
+            "for i in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < length; k++) {",
+            "for (int k = 0; k <= length; k++) {"
+          ],
+          "margins": [
+            0.011683806777000427,
+            -0.012279560789465904
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, length):",
+            "for i in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < length; idx++) {",
+            "for (int idx = 1; idx <= length; idx++) {"
+          ],
+          "margins": [
+            0.07360511273145676,
+            -0.05992082506418228
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, n):",
+            "for index in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < n; pos++) {",
+            "for (int pos = 0; pos <= n; pos++) {"
+          ],
+          "margins": [
+            -0.04786704480648041,
+            0.02578219771385193
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, n):",
+            "for index in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < n; k++) {",
+            "for (int k = 1; k <= n; k++) {"
+          ],
+          "margins": [
+            0.0009963810443878174,
+            -0.001594245433807373
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, size):",
+            "for index in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < size; idx++) {",
+            "for (int idx = 0; idx <= size; idx++) {"
+          ],
+          "margins": [
+            -0.02653437852859497,
+            0.01522089820355177
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, size):",
+            "for index in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < size; pos++) {",
+            "for (int pos = 1; pos <= size; pos++) {"
+          ],
+          "margins": [
+            0.012964293360710144,
+            -0.009131871163845062
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, limit):",
+            "for index in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < limit; k++) {",
+            "for (int k = 0; k <= limit; k++) {"
+          ],
+          "margins": [
+            0.005759768187999725,
+            -0.005234129726886749
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, limit):",
+            "for index in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < limit; idx++) {",
+            "for (int idx = 1; idx <= limit; idx++) {"
+          ],
+          "margins": [
+            0.024048447608947754,
+            -0.013544932007789612
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, length):",
+            "for index in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < length; pos++) {",
+            "for (int pos = 0; pos <= length; pos++) {"
+          ],
+          "margins": [
+            -0.006805717945098877,
+            -0.007043123245239258
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, length):",
+            "for index in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < length; k++) {",
+            "for (int k = 1; k <= length; k++) {"
+          ],
+          "margins": [
+            0.008005708456039429,
+            -0.006435275077819824
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, n):",
+            "for counter in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < n; idx++) {",
+            "for (int idx = 0; idx <= n; idx++) {"
+          ],
+          "margins": [
+            -0.021394804120063782,
+            0.0021623466163873672
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, n):",
+            "for counter in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < n; pos++) {",
+            "for (int pos = 1; pos <= n; pos++) {"
+          ],
+          "margins": [
+            0.012635137885808945,
+            -0.015510320663452148
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, size):",
+            "for counter in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < size; k++) {",
+            "for (int k = 0; k <= size; k++) {"
+          ],
+          "margins": [
+            -0.0022417306900024414,
+            0.0012777894735336304
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, size):",
+            "for counter in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < size; idx++) {",
+            "for (int idx = 1; idx <= size; idx++) {"
+          ],
+          "margins": [
+            0.011646926403045654,
+            -0.00922161340713501
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, limit):",
+            "for counter in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < limit; pos++) {",
+            "for (int pos = 0; pos <= limit; pos++) {"
+          ],
+          "margins": [
+            0.01636981964111328,
+            -0.02382013201713562
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, limit):",
+            "for counter in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < limit; k++) {",
+            "for (int k = 1; k <= limit; k++) {"
+          ],
+          "margins": [
+            0.0038640201091766357,
+            -0.0019345283508300781
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, length):",
+            "for counter in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < length; idx++) {",
+            "for (int idx = 0; idx <= length; idx++) {"
+          ],
+          "margins": [
+            -0.002458512783050537,
+            -0.009338721632957458
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, length):",
+            "for counter in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < length; pos++) {",
+            "for (int pos = 1; pos <= length; pos++) {"
+          ],
+          "margins": [
+            0.0610261932015419,
+            -0.05353715270757675
+          ]
+        }
+      ]
+    },
+    {
+      "method": "vec2vec",
+      "seed": 23,
+      "correct": 16,
+      "both": 0,
+      "ties": 0,
+      "cases": [
+        {
+          "python": [
+            "for i in range(0, n):",
+            "for i in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < n; k++) {",
+            "for (int k = 0; k <= n; k++) {"
+          ],
+          "margins": [
+            -0.0046447813510894775,
+            -0.0018964707851409912
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, n):",
+            "for i in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < n; idx++) {",
+            "for (int idx = 1; idx <= n; idx++) {"
+          ],
+          "margins": [
+            0.0005879104137420654,
+            -0.0028632134199142456
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, size):",
+            "for i in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < size; pos++) {",
+            "for (int pos = 0; pos <= size; pos++) {"
+          ],
+          "margins": [
+            -0.012662500143051147,
+            -0.008706897497177124
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, size):",
+            "for i in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < size; k++) {",
+            "for (int k = 1; k <= size; k++) {"
+          ],
+          "margins": [
+            0.007365673780441284,
+            -0.011872589588165283
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, limit):",
+            "for i in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < limit; idx++) {",
+            "for (int idx = 0; idx <= limit; idx++) {"
+          ],
+          "margins": [
+            -0.028914064168930054,
+            0.015187203884124756
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, limit):",
+            "for i in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < limit; pos++) {",
+            "for (int pos = 1; pos <= limit; pos++) {"
+          ],
+          "margins": [
+            -0.02749115787446499,
+            0.014250069856643677
+          ]
+        },
+        {
+          "python": [
+            "for i in range(0, length):",
+            "for i in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < length; k++) {",
+            "for (int k = 0; k <= length; k++) {"
+          ],
+          "margins": [
+            -0.0006452202796936035,
+            -0.0039743781089782715
+          ]
+        },
+        {
+          "python": [
+            "for i in range(1, length):",
+            "for i in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < length; idx++) {",
+            "for (int idx = 1; idx <= length; idx++) {"
+          ],
+          "margins": [
+            0.0163765549659729,
+            -0.029771864414215088
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, n):",
+            "for index in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < n; pos++) {",
+            "for (int pos = 0; pos <= n; pos++) {"
+          ],
+          "margins": [
+            -0.011932909488677979,
+            -0.0004137754440307617
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, n):",
+            "for index in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < n; k++) {",
+            "for (int k = 1; k <= n; k++) {"
+          ],
+          "margins": [
+            0.008751362562179565,
+            -0.008038371801376343
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, size):",
+            "for index in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < size; idx++) {",
+            "for (int idx = 0; idx <= size; idx++) {"
+          ],
+          "margins": [
+            -0.006592512130737305,
+            -0.010504424571990967
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, size):",
+            "for index in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < size; pos++) {",
+            "for (int pos = 1; pos <= size; pos++) {"
+          ],
+          "margins": [
+            0.03301361948251724,
+            -0.040279291570186615
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, limit):",
+            "for index in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < limit; k++) {",
+            "for (int k = 0; k <= limit; k++) {"
+          ],
+          "margins": [
+            -0.00522381067276001,
+            -0.001568138599395752
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, limit):",
+            "for index in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < limit; idx++) {",
+            "for (int idx = 1; idx <= limit; idx++) {"
+          ],
+          "margins": [
+            0.018650710582733154,
+            -0.023335903882980347
+          ]
+        },
+        {
+          "python": [
+            "for index in range(0, length):",
+            "for index in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < length; pos++) {",
+            "for (int pos = 0; pos <= length; pos++) {"
+          ],
+          "margins": [
+            -0.008669912815093994,
+            -0.011832088232040405
+          ]
+        },
+        {
+          "python": [
+            "for index in range(1, length):",
+            "for index in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < length; k++) {",
+            "for (int k = 1; k <= length; k++) {"
+          ],
+          "margins": [
+            0.012029439210891724,
+            -0.014318495988845825
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, n):",
+            "for counter in range(0, n + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < n; idx++) {",
+            "for (int idx = 0; idx <= n; idx++) {"
+          ],
+          "margins": [
+            -0.014441430568695068,
+            0.007465153932571411
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, n):",
+            "for counter in range(1, n + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < n; pos++) {",
+            "for (int pos = 1; pos <= n; pos++) {"
+          ],
+          "margins": [
+            0.006434671580791473,
+            -0.008816909044981003
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, size):",
+            "for counter in range(0, size + 1):"
+          ],
+          "java": [
+            "for (int k = 0; k < size; k++) {",
+            "for (int k = 0; k <= size; k++) {"
+          ],
+          "margins": [
+            0.005964219570159912,
+            -0.013072013854980469
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, size):",
+            "for counter in range(1, size + 1):"
+          ],
+          "java": [
+            "for (int idx = 1; idx < size; idx++) {",
+            "for (int idx = 1; idx <= size; idx++) {"
+          ],
+          "margins": [
+            0.02462741732597351,
+            -0.037312477827072144
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, limit):",
+            "for counter in range(0, limit + 1):"
+          ],
+          "java": [
+            "for (int pos = 0; pos < limit; pos++) {",
+            "for (int pos = 0; pos <= limit; pos++) {"
+          ],
+          "margins": [
+            -0.029122188687324524,
+            0.004045724868774414
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, limit):",
+            "for counter in range(1, limit + 1):"
+          ],
+          "java": [
+            "for (int k = 1; k < limit; k++) {",
+            "for (int k = 1; k <= limit; k++) {"
+          ],
+          "margins": [
+            0.004584908485412598,
+            -0.007507294416427612
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(0, length):",
+            "for counter in range(0, length + 1):"
+          ],
+          "java": [
+            "for (int idx = 0; idx < length; idx++) {",
+            "for (int idx = 0; idx <= length; idx++) {"
+          ],
+          "margins": [
+            -0.005527019500732422,
+            -0.009376168251037598
+          ]
+        },
+        {
+          "python": [
+            "for counter in range(1, length):",
+            "for counter in range(1, length + 1):"
+          ],
+          "java": [
+            "for (int pos = 1; pos < length; pos++) {",
+            "for (int pos = 1; pos <= length; pos++) {"
+          ],
+          "margins": [
+            0.01832222193479538,
+            -0.02740485966205597
+          ]
+        }
+      ]
+    }
+  ]
+}

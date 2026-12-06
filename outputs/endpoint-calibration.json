@@ -1,0 +1,194 @@
+{
+  "endpoint-followup-context-13.json": [
+    {
+      "method": "GeoWarP",
+      "step": 30,
+      "raw": 0,
+      "calibrated": 0
+    },
+    {
+      "method": "vec2vec",
+      "step": 600,
+      "raw": 1,
+      "calibrated": 3
+    },
+    {
+      "method": "vec2vec",
+      "step": 2000,
+      "raw": 4,
+      "calibrated": 6
+    },
+    {
+      "method": "vec2vec",
+      "step": 3000,
+      "raw": 8,
+      "calibrated": 3
+    },
+    {
+      "method": "vec2vec",
+      "step": 4000,
+      "raw": 9,
+      "calibrated": 3
+    }
+  ],
+  "endpoint-followup-context-23.json": [
+    {
+      "method": "GeoWarP",
+      "step": 30,
+      "raw": 0,
+      "calibrated": 0
+    },
+    {
+      "method": "vec2vec",
+      "step": 600,
+      "raw": 1,
+      "calibrated": 2
+    },
+    {
+      "method": "vec2vec",
+      "step": 2000,
+      "raw": 0,
+      "calibrated": 0
+    },
+    {
+      "method": "vec2vec",
+      "step": 3000,
+      "raw": 0,
+      "calibrated": 0
+    },
+    {
+      "method": "vec2vec",
+      "step": 4000,
+      "raw": 0,
+      "calibrated": 1
+    }
+  ],
+  "endpoint-followup-context-3.json": [
+    {
+      "method": "GeoWarP",
+      "step": 30,
+      "raw": 0,
+      "calibrated": 1
+    },
+    {
+      "method": "vec2vec",
+      "step": 600,
+      "raw": 2,
+      "calibrated": 3
+    },
+    {
+      "method": "vec2vec",
+      "step": 2000,
+      "raw": 1,
+      "calibrated": 0
+    },
+    {
+      "method": "vec2vec",
+      "step": 3000,
+      "raw": 2,
+      "calibrated": 0
+    },
+    {
+      "method": "vec2vec",
+      "step": 4000,
+      "raw": 0,
+      "calibrated": 0
+    }
+  ],
+  "endpoint-followup-header-13.json": [
+    {
+      "method": "GeoWarP",
+      "step": 30,
+      "raw": 2,
+      "calibrated": 5
+    },
+    {
+      "method": "vec2vec",
+      "step": 600,
+      "raw": 0,
+      "calibrated": 0
+    },
+    {
+      "method": "vec2vec",
+      "step": 2000,
+      "raw": 1,
+      "calibrated": 4
+    },
+    {
+      "method": "vec2vec",
+      "step": 3000,
+      "raw": 2,
+      "calibrated": 1
+    },
+    {
+      "method": "vec2vec",
+      "step": 4000,
+      "raw": 1,
+      "calibrated": 2
+    }
+  ],
+  "endpoint-followup-header-23.json": [
+    {
+      "method": "GeoWarP",
+      "step": 30,
+      "raw": 0,
+      "calibrated": 2
+    },
+    {
+      "method": "vec2vec",
+      "step": 600,
+      "raw": 0,
+      "calibrated": 0
+    },
+    {
+      "method": "vec2vec",
+      "step": 2000,
+      "raw": 0,
+      "calibrated": 0
+    },
+    {
+      "method": "vec2vec",
+      "step": 3000,
+      "raw": 0,
+      "calibrated": 0
+    },
+    {
+      "method": "vec2vec",
+      "step": 4000,
+      "raw": 0,
+      "calibrated": 0
+    }
+  ],
+  "endpoint-followup-header-3.json": [
+    {
+      "method": "GeoWarP",
+      "step": 30,
+      "raw": 2,
+      "calibrated": 3
+    },
+    {
+      "method": "vec2vec",
+      "step": 600,
+      "raw": 0,
+      "calibrated": 0
+    },
+    {
+      "method": "vec2vec",
+      "step": 2000,
+      "raw": 0,
+      "calibrated": 0
+    },
+    {
+      "method": "vec2vec",
+      "step": 3000,
+      "raw": 0,
+      "calibrated": 0
+    },
+    {
+      "method": "vec2vec",
+      "step": 4000,
+      "raw": 0,
+      "calibrated": 0
+    }
+  ]
+}

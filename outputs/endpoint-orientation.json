@@ -1,0 +1,340 @@
+{
+  "endpoint-results.json": [
+    {
+      "method": "GeoWarP",
+      "seed": 3,
+      "step": null,
+      "both": 2,
+      "oriented": 19,
+      "reversed": 5,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": 3,
+      "step": null,
+      "both": 0,
+      "oriented": 13,
+      "reversed": 11,
+      "cases": 24
+    },
+    {
+      "method": "GeoWarP",
+      "seed": 13,
+      "step": null,
+      "both": 2,
+      "oriented": 17,
+      "reversed": 7,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": 13,
+      "step": null,
+      "both": 0,
+      "oriented": 9,
+      "reversed": 15,
+      "cases": 24
+    },
+    {
+      "method": "GeoWarP",
+      "seed": 23,
+      "step": null,
+      "both": 0,
+      "oriented": 11,
+      "reversed": 13,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": 23,
+      "step": null,
+      "both": 0,
+      "oriented": 1,
+      "reversed": 23,
+      "cases": 24
+    }
+  ],
+  "endpoint-followup-context-13.json": [
+    {
+      "method": "GeoWarP",
+      "seed": null,
+      "step": 30,
+      "both": 0,
+      "oriented": 12,
+      "reversed": 12,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 600,
+      "both": 1,
+      "oriented": 24,
+      "reversed": 0,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 2000,
+      "both": 4,
+      "oriented": 24,
+      "reversed": 0,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 3000,
+      "both": 8,
+      "oriented": 24,
+      "reversed": 0,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 4000,
+      "both": 9,
+      "oriented": 24,
+      "reversed": 0,
+      "cases": 24
+    }
+  ],
+  "endpoint-followup-context-23.json": [
+    {
+      "method": "GeoWarP",
+      "seed": null,
+      "step": 30,
+      "both": 0,
+      "oriented": 0,
+      "reversed": 24,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 600,
+      "both": 1,
+      "oriented": 21,
+      "reversed": 3,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 2000,
+      "both": 0,
+      "oriented": 7,
+      "reversed": 17,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 3000,
+      "both": 0,
+      "oriented": 7,
+      "reversed": 17,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 4000,
+      "both": 0,
+      "oriented": 9,
+      "reversed": 15,
+      "cases": 24
+    }
+  ],
+  "endpoint-followup-context-3.json": [
+    {
+      "method": "GeoWarP",
+      "seed": null,
+      "step": 30,
+      "both": 0,
+      "oriented": 9,
+      "reversed": 15,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 600,
+      "both": 2,
+      "oriented": 23,
+      "reversed": 1,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 2000,
+      "both": 1,
+      "oriented": 10,
+      "reversed": 14,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 3000,
+      "both": 2,
+      "oriented": 7,
+      "reversed": 17,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 4000,
+      "both": 0,
+      "oriented": 6,
+      "reversed": 18,
+      "cases": 24
+    }
+  ],
+  "endpoint-followup-header-13.json": [
+    {
+      "method": "GeoWarP",
+      "seed": null,
+      "step": 30,
+      "both": 2,
+      "oriented": 17,
+      "reversed": 7,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 600,
+      "both": 0,
+      "oriented": 9,
+      "reversed": 15,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 2000,
+      "both": 1,
+      "oriented": 17,
+      "reversed": 7,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 3000,
+      "both": 2,
+      "oriented": 20,
+      "reversed": 4,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 4000,
+      "both": 1,
+      "oriented": 20,
+      "reversed": 4,
+      "cases": 24
+    }
+  ],
+  "endpoint-followup-header-23.json": [
+    {
+      "method": "GeoWarP",
+      "seed": null,
+      "step": 30,
+      "both": 0,
+      "oriented": 11,
+      "reversed": 13,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 600,
+      "both": 0,
+      "oriented": 1,
+      "reversed": 23,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 2000,
+      "both": 0,
+      "oriented": 0,
+      "reversed": 24,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 3000,
+      "both": 0,
+      "oriented": 0,
+      "reversed": 24,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 4000,
+      "both": 0,
+      "oriented": 0,
+      "reversed": 24,
+      "cases": 24
+    }
+  ],
+  "endpoint-followup-header-3.json": [
+    {
+      "method": "GeoWarP",
+      "seed": null,
+      "step": 30,
+      "both": 2,
+      "oriented": 19,
+      "reversed": 5,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 600,
+      "both": 0,
+      "oriented": 13,
+      "reversed": 11,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 2000,
+      "both": 0,
+      "oriented": 2,
+      "reversed": 22,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 3000,
+      "both": 0,
+      "oriented": 7,
+      "reversed": 17,
+      "cases": 24
+    },
+    {
+      "method": "vec2vec",
+      "seed": null,
+      "step": 4000,
+      "both": 0,
+      "oriented": 7,
+      "reversed": 17,
+      "cases": 24
+    }
+  ]
+}
