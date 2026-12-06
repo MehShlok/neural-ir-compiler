@@ -1,0 +1,430 @@
+{
+  "inputs": [
+    -5,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    5,
+    9
+  ],
+  "training_branch_programs": 0,
+  "results": [
+    {
+      "program": "guarded copy then use",
+      "language": "Python",
+      "source": "a = 3\nb = 7\nfor i in range(0, 1):\n    if n > 0:\n        a = b\n    b = a * 2\nprint(b)",
+      "state": [
+        "a",
+        "b"
+      ],
+      "joins": [
+        {
+          "variable": "a",
+          "result": "body2",
+          "on_true": "body1",
+          "on_false": "carry0",
+          "incoming": "carry0"
+        }
+      ],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "intervention_errors": {
+        "true": 4,
+        "false": 5,
+        "invert": 9
+      }
+    },
+    {
+      "program": "guarded copy then use",
+      "language": "Java",
+      "source": "int a=3; int b=7; for (int i=0; i<1; i++) { if (n > 0) a=b; b=a*2; } System.out.println(b);",
+      "state": [
+        "a",
+        "b"
+      ],
+      "joins": [
+        {
+          "variable": "a",
+          "result": "body2",
+          "on_true": "body1",
+          "on_false": "carry0",
+          "incoming": "carry0"
+        }
+      ],
+      "outputs": [
+        6,
+        6,
+        6,
+        6,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "intervention_errors": {
+        "true": 4,
+        "false": 5,
+        "invert": 9
+      }
+    },
+    {
+      "program": "distinct assignments",
+      "language": "Python",
+      "source": "a = 3\nb = 7\nfor i in range(0, 1):\n    if n < 2:\n        a = b + n\n    else:\n        a = b - n\nprint(a)",
+      "state": [
+        "a"
+      ],
+      "joins": [
+        {
+          "variable": "a",
+          "result": "body3",
+          "on_true": "body1",
+          "on_false": "body2",
+          "incoming": "carry0"
+        }
+      ],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "intervention_errors": {
+        "true": 4,
+        "false": 4,
+        "invert": 8
+      }
+    },
+    {
+      "program": "distinct assignments",
+      "language": "Java",
+      "source": "int a=3; int b=7; for (int i=0; i<1; i++) { if(n<2) a=b+n; else a=b-n; } System.out.println(a);",
+      "state": [
+        "a"
+      ],
+      "joins": [
+        {
+          "variable": "a",
+          "result": "body3",
+          "on_true": "body1",
+          "on_false": "body2",
+          "incoming": "carry0"
+        }
+      ],
+      "outputs": [
+        2,
+        5,
+        6,
+        7,
+        8,
+        5,
+        4,
+        2,
+        -2
+      ],
+      "intervention_errors": {
+        "true": 4,
+        "false": 4,
+        "invert": 8
+      }
+    },
+    {
+      "program": "different branch targets",
+      "language": "Python",
+      "source": "a = 3\nb = 7\nfor i in range(0, n):\n    if i < 2:\n        b = a + b\n    else:\n        a = b - a\nprint(a+b)",
+      "state": [
+        "a",
+        "b"
+      ],
+      "joins": [
+        {
+          "variable": "a",
+          "result": "body3",
+          "on_true": "carry0",
+          "on_false": "body2",
+          "incoming": "carry0"
+        },
+        {
+          "variable": "b",
+          "result": "body4",
+          "on_true": "body1",
+          "on_false": "carry1",
+          "incoming": "carry1"
+        }
+      ],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "intervention_errors": {
+        "true": 3,
+        "false": 5,
+        "invert": 5
+      }
+    },
+    {
+      "program": "different branch targets",
+      "language": "Java",
+      "source": "int a=3; int b=7; for (int i=0; i<n; i++) { if(i<2){b=a+b;}else{a=b-a;} } System.out.println(a+b);",
+      "state": [
+        "a",
+        "b"
+      ],
+      "joins": [
+        {
+          "variable": "a",
+          "result": "body3",
+          "on_true": "carry0",
+          "on_false": "body2",
+          "incoming": "carry0"
+        },
+        {
+          "variable": "b",
+          "result": "body4",
+          "on_true": "body1",
+          "on_false": "carry1",
+          "incoming": "carry1"
+        }
+      ],
+      "outputs": [
+        10,
+        10,
+        10,
+        10,
+        13,
+        16,
+        23,
+        23,
+        23
+      ],
+      "intervention_errors": {
+        "true": 3,
+        "false": 5,
+        "invert": 5
+      }
+    },
+    {
+      "program": "sequential writes in one arm",
+      "language": "Python",
+      "source": "a = 3\nb = 7\nfor i in range(0, 4):\n    if i == n:\n        a = b\n        b = a + 2\n    a = a + b\nprint(a)",
+      "state": [
+        "a",
+        "b"
+      ],
+      "joins": [
+        {
+          "variable": "a",
+          "result": "body3",
+          "on_true": "body1",
+          "on_false": "carry0",
+          "incoming": "carry0"
+        },
+        {
+          "variable": "b",
+          "result": "body4",
+          "on_true": "body2",
+          "on_false": "carry1",
+          "incoming": "carry1"
+        }
+      ],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "intervention_errors": {
+        "true": 9,
+        "false": 4,
+        "invert": 9
+      }
+    },
+    {
+      "program": "sequential writes in one arm",
+      "language": "Java",
+      "source": "int a=3; int b=7; for (int i=0; i<4; i++) { if(i==n){a=b; b=a+2;} a=a+b; } System.out.println(a);",
+      "state": [
+        "a",
+        "b"
+      ],
+      "joins": [
+        {
+          "variable": "a",
+          "result": "body3",
+          "on_true": "body1",
+          "on_false": "carry0",
+          "incoming": "carry0"
+        },
+        {
+          "variable": "b",
+          "result": "body4",
+          "on_true": "body2",
+          "on_false": "carry1",
+          "incoming": "carry1"
+        }
+      ],
+      "outputs": [
+        31,
+        31,
+        31,
+        43,
+        34,
+        25,
+        16,
+        31,
+        31
+      ],
+      "intervention_errors": {
+        "true": 9,
+        "false": 4,
+        "invert": 9
+      }
+    },
+    {
+      "program": "nested joins",
+      "language": "Python",
+      "source": "a = 3\nb = 7\nfor i in range(0, n):\n    if i >= 1:\n        if a != b:\n            a = b + i\n        else:\n            b = a * 2\n    else:\n        b = a\nprint(a-b)",
+      "state": [
+        "a",
+        "b"
+      ],
+      "joins": [
+        {
+          "variable": "a",
+          "result": "body3",
+          "on_true": "body1",
+          "on_false": "carry0",
+          "incoming": "carry0"
+        },
+        {
+          "variable": "b",
+          "result": "body4",
+          "on_true": "carry1",
+          "on_false": "body2",
+          "incoming": "carry1"
+        },
+        {
+          "variable": "a",
+          "result": "body6",
+          "on_true": "body3",
+          "on_false": "carry0",
+          "incoming": "carry0"
+        },
+        {
+          "variable": "b",
+          "result": "body7",
+          "on_true": "body4",
+          "on_false": "body5",
+          "incoming": "carry1"
+        }
+      ],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "intervention_errors": {
+        "true": 1,
+        "false": 4,
+        "invert": 5
+      }
+    },
+    {
+      "program": "nested joins",
+      "language": "Java",
+      "source": "int a=3; int b=7; for (int i=0; i<n; i++) { if(i>=1){if(a!=b){a=b+i;}else{b=a*2;}}else{b=a;} } System.out.println(a-b);",
+      "state": [
+        "a",
+        "b"
+      ],
+      "joins": [
+        {
+          "variable": "a",
+          "result": "body3",
+          "on_true": "body1",
+          "on_false": "carry0",
+          "incoming": "carry0"
+        },
+        {
+          "variable": "b",
+          "result": "body4",
+          "on_true": "carry1",
+          "on_false": "body2",
+          "incoming": "carry1"
+        },
+        {
+          "variable": "a",
+          "result": "body6",
+          "on_true": "body3",
+          "on_false": "carry0",
+          "incoming": "carry0"
+        },
+        {
+          "variable": "b",
+          "result": "body7",
+          "on_true": "body4",
+          "on_false": "body5",
+          "incoming": "carry1"
+        }
+      ],
+      "outputs": [
+        -4,
+        -4,
+        -4,
+        -4,
+        0,
+        -3,
+        2,
+        4,
+        8
+      ],
+      "intervention_errors": {
+        "true": 1,
+        "false": 4,
+        "invert": 5
+      }
+    }
+  ],
+  "native_matches": 90,
+  "intervention_errors": {
+    "true": 42,
+    "false": 44,
+    "invert": 72
+  }
+}

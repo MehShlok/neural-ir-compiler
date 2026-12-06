@@ -89,3 +89,11 @@ Run the structural experiment with the same dependencies as the composition chec
     python -m neural_ir.check_structural_region
 
 The experiment fits a local backwards dependency rule from generated straight-line assignments using symbolic substitution as the teacher. It applies the fitted rule repeatedly across a counted loop to infer which variables to carry. A deterministic dataflow analysis provides a matched baseline. A one-slot intervention tests whether the extra state affects outputs. The compiler emits a function for the Python runtime and applies Java int wrapping for Java arithmetic. It evaluates zero through three carried values, zero iterations, overwrites, and an overflow case against native Python and Java. The grammar, iteration boundary, fixed-point algorithm and language-specific number semantics are supplied. [Measurements](outputs/structural-region.json)
+
+### Conditional updates
+
+Run the held-out branch experiment with the same Python and Java setup.
+
+    python -m neural_ir.check_conditional_joins
+
+Both frontends support integer comparisons and nested assignments inside the counted loop. Each arm starts with the incoming variable definitions. When the arms produce different definitions for a name, the compiler records the two incoming edges of a join and emits a move on each path. An omitted else reuses the incoming definition. The fitted straight-line dependency rule is reused inside the arms; the compiler supplies comparison semantics, branch traversal and merging. The evaluator checks the join wiring, native outputs and always-true, always-false and inverted-guard controls. [Conditional experiment results](outputs/conditional-joins.json)

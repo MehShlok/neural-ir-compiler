@@ -29,6 +29,27 @@ def py_assign(s):
     return s.targets[0].id, py_expr(s.value)
 
 
+@dataclass(frozen=True)
+class Branch:
+    guard: tuple
+    yes: tuple
+    no: tuple
+
+
+COMPARISONS = {"<", "<=", "==", "!=", ">=", ">"}
+
+
+def py_statement(node):
+    if not isinstance(node, ast.If):
+        return py_assign(node)
+    test = node.test
+    require(isinstance(test, ast.Compare) and len(test.ops) == 1)
+    symbol = ast.unparse(ast.Compare(ast.Name("x",ast.Load()), test.ops, [ast.Name("y",ast.Load())])).split()[1]
+    require(symbol in COMPARISONS)
+    return Branch((symbol, py_expr(test.left), py_expr(test.comparators[0])),
+                  tuple(map(py_statement, node.body)), tuple(map(py_statement, node.orelse)))
+
+
 def python_region(source):
     nodes = ast.parse(source).body
     require(len(nodes)>=2)
@@ -40,7 +61,7 @@ def python_region(source):
     call = output.value
     require(isinstance(call.func,ast.Name) and call.func.id=="print" and len(call.args)==1 and not call.keywords)
     return ([py_assign(s) for s in initializers], loop.target.id, py_expr(r.args[0]), py_expr(r.args[1]), "range",
-            [py_assign(s) for s in loop.body], py_expr(call.args[0]))
+            [py_statement(s) for s in loop.body], py_expr(call.args[0]))
 
 
 def java_region(source):
@@ -79,23 +100,38 @@ def java_region(source):
     require(isinstance(cond,j.BinaryOperation) and expr(cond.operandl)==index and cond.operator in ("<","<="))
     require(len(ctl.update)==1 and isinstance(ctl.update[0],j.MemberReference) and
             ctl.update[0].member==index and ctl.update[0].postfix_operators==["++"] and not ctl.update[0].qualifier)
-    updates=[]
     initial=[declaration(s) for s in initializers]
     declared={index,"n",*(key for key,_ in initial)}
     require(len(declared)==len(initial)+2)
-    for stmt in loop.body.statements:
+    def statement(stmt, local):
+        if isinstance(stmt, j.IfStatement):
+            guard = stmt.condition
+            require(isinstance(guard, j.BinaryOperation) and guard.operator in COMPARISONS
+                    and not getattr(guard, "prefix_operators", None)
+                    and not getattr(guard, "postfix_operators", None))
+            def arm(part):
+                if part is None:
+                    return ()
+                items = part.statements if isinstance(part, j.BlockStatement) else [part]
+                scope = local.copy()
+                require(not any(isinstance(s,j.LocalVariableDeclaration) for s in items),
+                        "Branch-local declarations outside this subset")
+                return tuple(statement(s, scope) for s in items)
+            return Branch((guard.operator, expr(guard.operandl), expr(guard.operandr)),
+                          arm(stmt.then_statement), arm(stmt.else_statement))
         if isinstance(stmt,j.LocalVariableDeclaration):
             key,value=declaration(stmt)
-            require(key not in declared)
-            declared.add(key)
+            require(key not in local)
+            local.add(key)
         else:
             require(isinstance(stmt,j.StatementExpression) and isinstance(stmt.expression,j.Assignment))
             a=stmt.expression
             key,value=expr(a.expressionl),expr(a.value)
-            require(isinstance(key,str) and key in declared and a.type in ("=","+=","-=","*="))
+            require(isinstance(key,str) and key in local and a.type in ("=","+=","-=","*="))
             if a.type!="=":
                 value=(a.type[:-1],key,value)
-        updates.append((key,value))
+        return key,value
+    updates = [statement(stmt, declared) for stmt in loop.body.statements]
     require(isinstance(out,j.StatementExpression) and isinstance(out.expression,j.MethodInvocation))
     call=out.expression
     require(call.member=="println" and call.qualifier=="System.out" and len(call.arguments)==1 and not call.selectors)
@@ -165,6 +201,7 @@ def lower(source,language,model):
     initializers,index,start,stop,form,body,out=(python_region if language=="Python" else java_region)(source)
     require(len(initializers)==1)
     acc,initial=initializers[0]
+    require(not any(isinstance(stmt, Branch) for stmt in body), "Use compile_region for branches")
     require(len({acc,index,"n"})==3 and out==acc and all(k not in (index,"n") for k,_ in body))
     if language=="Python":
         require(all(k not in {"print","range"} for k in [acc,index,*[key for key,_ in body]]))

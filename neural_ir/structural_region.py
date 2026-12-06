@@ -1,6 +1,6 @@
 """Infer loop-carried values by dependency closure and emit a backend function."""
 from dataclasses import dataclass
-from .composition import java_region, python_region, require
+from .composition import Branch, java_region, python_region, require
 from .composition_model import endpoint_delta
 from .dependency_induction import transfer
 
@@ -13,21 +13,43 @@ def refs(expr):
     return refs(expr[1]) | refs(expr[2])
 
 
-def infer_state(initial, index, updates, output, rule=None):
-    outer = {key for key, _ in initial}
-    written = {key for key, _ in updates}
-    live = refs(output)
-    require(live <= outer | {"n"}, "Output must be defined for zero iterations")
-    # Trace the required exit values backwards through one straight-line body.
-    # Repeat until dependencies carried from the previous iteration stabilize.
-    while True:
-        before = set(live)
-        for key, expression in reversed(updates):
+def written_names(statements):
+    keys = set()
+    for stmt in statements:
+        if isinstance(stmt, Branch):
+            keys.update(written_names(stmt.yes))
+            keys.update(written_names(stmt.no))
+        else:
+            keys.add(stmt[0])
+    return keys
+
+
+def live_before(statements, live, rule):
+    before = set(live)
+    for stmt in reversed(statements):
+        if isinstance(stmt, Branch):
+            if before & (written_names(stmt.yes) | written_names(stmt.no)):
+                before = (refs(stmt.guard) | live_before(stmt.yes, before, rule)
+                          | live_before(stmt.no, before, rule))
+        else:
+            key, expression = stmt
             if rule is not None:
                 before = transfer(rule, key, refs(expression), before)
             elif key in before:
                 before.remove(key)
                 before.update(refs(expression))
+    return before
+
+
+def infer_state(initial, index, updates, output, rule=None):
+    outer = {key for key, _ in initial}
+    written = written_names(updates)
+    live = refs(output)
+    require(live <= outer | {"n"}, "Output must be defined for zero iterations")
+    # Trace the required exit values backwards through one straight-line body.
+    # Repeat until dependencies carried from the previous iteration stabilize.
+    while True:
+        before = live_before(updates, live, rule)
         require(before <= outer | {index, "n"}, "Read of an uninitialized value")
         expanded = live | (before & outer)
         if expanded == live:
@@ -45,14 +67,16 @@ class CompiledRegion:
     state: tuple
     code: str
     function: object
+    joins: tuple
 
 
-def compile_region(source, language, model, *, rule=None, drop=()):
+def compile_region(source, language, model, *, rule=None, drop=(), selection="guard"):
     require(language in ("Python", "Java"))
+    require(selection in ("guard", "true", "false", "invert"))
     parse = python_region if language == "Python" else java_region
     initial, index, start, stop, form, updates, output = parse(source)
     names = {key for key, _ in initial}
-    written = {key for key, _ in updates}
+    written = written_names(updates)
     require(not ({index, "n", "print", "range"} & names))
     require(not ({index, "n", "print", "range"} & written))
     require(index not in ("n", "range", "print"))
@@ -90,13 +114,55 @@ def compile_region(source, language, model, *, rule=None, drop=()):
         env[key] = local
     outer = dict(env)
     env[index] = "counter"
-    for j,(key,expr) in enumerate(updates):
-        value = emit(expr)
-        env[key] = f"body{j}"
-        lines.append(f"        body{j} = {value}")
+    joins = []
+    serial = 0
+    def fresh():
+        nonlocal serial
+        serial += 1
+        return f"body{serial}"
+
+    def emit_statements(statements, indent):
+        nonlocal env
+        if not statements:
+            lines.append(indent + "pass")
+        for stmt in statements:
+            if not isinstance(stmt, Branch):
+                key, expr = stmt
+                value = emit(expr)
+                env[key] = fresh()
+                lines.append(f"{indent}{env[key]} = {value}")
+                continue
+            op, left, right = stmt.guard
+            guard = f"({emit(left)} {op} {emit(right)})"
+            if selection == "invert":
+                guard = "not " + guard
+            elif selection != "guard":
+                guard = str(selection == "true")
+            incoming = env.copy()
+            lines.append(f"{indent}if {guard}:")
+            emit_statements(stmt.yes, indent + "    ")
+            yes = env.copy()
+            split = len(lines)
+            env = incoming.copy()
+            lines.append(indent + "else:")
+            emit_statements(stmt.no, indent + "    ")
+            no = env.copy()
+            env = {}
+            true_moves = []
+            for key in sorted(yes.keys() & no.keys()):
+                if yes[key] == no[key]:
+                    env[key] = yes[key]
+                    continue
+                merged = fresh()
+                true_moves.append(f"{indent}    {merged} = {yes[key]}")
+                lines.append(f"{indent}    {merged} = {no[key]}")
+                joins.append(dict(variable=key, result=merged, on_true=yes[key], on_false=no[key],
+                                  incoming=incoming.get(key)))
+                env[key] = merged
+            lines[split:split] = true_moves
+
+    emit_statements(updates, "        ")
     lines.extend(f"        {outer[key]} = {env[key]}" for key in state)
-    if not updates:
-        lines.append("        pass")
     env = outer
     lines.append(f"    return {emit(output)}")
     code = "\n".join(lines)
@@ -112,4 +178,4 @@ def compile_region(source, language, model, *, rule=None, drop=()):
         if language=="Java":
             require(-(1 << 31) <= n < 1 << 31)
         return scope["generated"](n)
-    return CompiledRegion(state, code, run)
+    return CompiledRegion(state, code, run, tuple(joins))
