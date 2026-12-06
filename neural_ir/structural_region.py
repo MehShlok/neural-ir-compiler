@@ -70,7 +70,7 @@ class CompiledRegion:
     joins: tuple
 
 
-def compile_region(source, language, model, *, rule=None, drop=(), selection="guard", selector=None):
+def compile_region(source, language, model, *, rule=None, drop=(), selection="guard", selector=None, placement=None):
     require(language in ("Python", "Java"))
     require(selection in ("guard", "true", "false", "invert"))
     parse = python_region if language == "Python" else java_region
@@ -114,6 +114,9 @@ def compile_region(source, language, model, *, rule=None, drop=(), selection="gu
         env[key] = local
     outer = dict(env)
     env[index] = "counter"
+    if placement is not None:
+        require(rule is not None, "Placement requires the dependency transfer rule")
+        placement.analyze(updates, env.keys(), state, rule)
     joins = []
     serial = 0
     def fresh():
@@ -154,7 +157,12 @@ def compile_region(source, language, model, *, rule=None, drop=(), selection="gu
             true_moves = []
             touched = written_names(stmt.yes) | written_names(stmt.no)
             for key in sorted(yes.keys() & no.keys()):
-                if key not in touched:
+                if placement is not None and not placement.needs(stmt, key):
+                    # A pruned definition can be referenced by dead, pure arithmetic.
+                    # Never read a branch-local temporary on the opposite path.
+                    env[key] = incoming.get(key, "0") if yes[key] != no[key] else yes[key]
+                    continue
+                if placement is None and key not in touched:
                     env[key] = yes[key]
                     continue
                 merged = fresh()

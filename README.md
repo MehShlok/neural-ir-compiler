@@ -103,3 +103,9 @@ Both frontends support integer comparisons and nested assignments inside the cou
     python -m neural_ir.check_learned_joins
 
 A pairwise logistic ranker fits two features (identifier equality and relative write position) from statically labeled synthetic straight-line assignments. At each join it chooses the incoming definition separately on each supplied predecessor path. Predicted edges feed code generation directly. Scope, candidate histories, join locations and the branch condition are supplied by the compiler. The benchmark compares the selector to exact reaching definitions and native execution across seven program shapes, their renamed variants and both languages. It includes equal-value overwrites where output equality can hide a wrong edge. [Measurements and control errors](outputs/learned-joins.json)
+
+### Learning whether a join is needed
+
+    python -m neural_ir.check_join_placement
+
+A two-feature logistic gate is fitted on 400 synthetic straight-line prefix/continuation examples per seed. Training labels come from tracking one perturbed source binding through a shared continuation. At evaluation the compiler supplies a loop-body control-flow graph, compares predecessor definition identities, and propagates downstream uses backwards with the fitted dependency rule. The gate scores variable/boundary pairs inside the loop body; the existing selector supplies operands for emitted joins. The loop header and its carried state remain separately inferred. Hand-audited placement, native outputs, and no-join, differing-definitions-only and exact symbolic controls are reported in [placement measurements](outputs/join-placement.json).

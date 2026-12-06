@@ -1,0 +1,159 @@
+{
+  "training_examples_per_seed": 400,
+  "features": [
+    "bias",
+    "distinct incoming identities",
+    "live at boundary"
+  ],
+  "weights": {
+    "seed_7": [
+      -12.759987773874153,
+      8.336084812762577,
+      7.982825956344415
+    ],
+    "seed_17": [
+      -12.737463567736391,
+      8.249173023198333,
+      8.117249398567623
+    ],
+    "seed_29": [
+      -12.887220433508597,
+      8.33512247910169,
+      8.255207788754818
+    ],
+    "exact_rule": [
+      -1.5,
+      1.0,
+      1.0
+    ],
+    "no_joins": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "distinct_only": [
+      -0.5,
+      1.0,
+      0.0
+    ]
+  },
+  "results": {
+    "seed_7": {
+      "true_joins": 56,
+      "false_joins": 0,
+      "missed_joins": 0,
+      "true_skips": 712,
+      "correct_outputs": 360,
+      "outputs": 360
+    },
+    "seed_17": {
+      "true_joins": 56,
+      "false_joins": 0,
+      "missed_joins": 0,
+      "true_skips": 712,
+      "correct_outputs": 360,
+      "outputs": 360
+    },
+    "seed_29": {
+      "true_joins": 56,
+      "false_joins": 0,
+      "missed_joins": 0,
+      "true_skips": 712,
+      "correct_outputs": 360,
+      "outputs": 360
+    },
+    "exact_rule": {
+      "true_joins": 56,
+      "false_joins": 0,
+      "missed_joins": 0,
+      "true_skips": 712,
+      "correct_outputs": 360,
+      "outputs": 360
+    },
+    "no_joins": {
+      "true_joins": 0,
+      "false_joins": 0,
+      "missed_joins": 56,
+      "true_skips": 712,
+      "correct_outputs": 200,
+      "outputs": 360
+    },
+    "distinct_only": {
+      "true_joins": 56,
+      "false_joins": 12,
+      "missed_joins": 0,
+      "true_skips": 700,
+      "correct_outputs": 360,
+      "outputs": 360
+    }
+  },
+  "hand_audited_sites": {
+    "guarded copy then use": [
+      [
+        "a"
+      ]
+    ],
+    "distinct assignments": [
+      [
+        "a"
+      ]
+    ],
+    "different branch targets": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "sequential writes in one arm": [
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "nested joins": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "a",
+        "b"
+      ]
+    ],
+    "overwrite before use": [
+      []
+    ],
+    "one live one dead": [
+      [
+        "a"
+      ]
+    ],
+    "transitive read then kill": [
+      [
+        "a"
+      ]
+    ],
+    "equal numeric values": [
+      [
+        "a"
+      ]
+    ],
+    "dead then live exits": [
+      [],
+      [
+        "a"
+      ]
+    ]
+  },
+  "inputs": [
+    -5,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    5,
+    9
+  ]
+}
