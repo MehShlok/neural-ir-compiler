@@ -90,6 +90,11 @@ def run(tasks, references, seed, method, reverse):
     buffer, table, history = [], {}, []
     seen = 0
     accumulated = np.zeros_like(head)
+    if method.startswith("ridge"):
+        width = int(method[5:])
+        projection = projection[:, :width]
+        head = head[:width].copy()
+        inverse_gram = np.eye(width) / 0.01
     order = list(reversed(tasks)) if reverse else list(tasks)
     for stage, lang in enumerate(order):
         rows = tasks[lang]
@@ -99,6 +104,13 @@ def run(tasks, references, seed, method, reverse):
         targets = np.eye(len(OPS))[labels]
         if method == "table":
             table.update(zip(keys, labels))
+        elif method.startswith("ridge"):
+            # Recursive ridge regression. Only the inverse Gram and readout persist.
+            for key, target in zip(features, targets):
+                preconditioned = inverse_gram @ key
+                gain = preconditioned / (1 + key @ preconditioned)
+                head += np.outer(gain, target - key @ head)
+                inverse_gram -= np.outer(gain, preconditioned)
         elif method == "merge":
             # Each specialist starts from the same zero head; merge task deltas by addition.
             accumulated += np.linalg.pinv(features) @ targets
@@ -153,7 +165,7 @@ def main():
                   operator.lshift, operator.rshift, operator.mod)
     references["primitives"] = np.array([[op(x, y) for x, y in INPUTS] for op in primitives])
     assert len(np.unique(references["primitives"], axis=0)) == len(OPS)
-    methods = ("sequential", "edit", "replay4", "replay16", "merge", "project8", "project32", "table")
+    methods = ("sequential", "edit", "replay4", "replay16", "merge", "project8", "project32", "table", "ridge16", "ridge32", "ridge64")
     report = []
     for count in (2, 4, 8):
         subset = {lang: rows[:count] for lang, rows in tasks.items()}
