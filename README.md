@@ -39,7 +39,7 @@ This compiles and runs the Java source, runs the Python source, and compares bot
 
 ## Source-grounded endpoint experiment
 
-The structured endpoint adapter estimates offsets from indexing patterns in CPython and OpenJDK sources. Its signed-offset runtime check compares Python, Java, and the IR interpreter. See [the project log](outputs/PROJECT_LOG.md) for scope and results and [experiment setup](outputs/ENDPOINT_EXPERIMENT.md) for the pinned external alignment dependency. Install PyTorch, NumPy, SciPy, scikit-learn, threadpoolctl and tqdm in the Python environment. Follow the experiment setup before running modules that import unpaired-rosetta.
+The structured endpoint adapter estimates offsets from indexing patterns in CPython and OpenJDK sources. Its signed-offset runtime check compares Python, Java, and the IR interpreter. See [experiment setup](outputs/ENDPOINT_EXPERIMENT.md) for the pinned external alignment dependency. Install PyTorch, NumPy, SciPy, scikit-learn, threadpoolctl and tqdm in the Python environment. Follow the experiment setup before running modules that import unpaired-rosetta.
 
     python -m neural_ir.check_grounded_execution
 

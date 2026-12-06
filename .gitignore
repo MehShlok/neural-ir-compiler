@@ -12,3 +12,6 @@ outputs/*.zip
 # Regenerate locally from the separately licensed Python and JDK sources.
 outputs/endpoint-index-evidence.json
 outputs/endpoint-allocation-evidence.json
+
+# Private working journal
+/outputs/PROJECT_LOG.md

@@ -20,5 +20,5 @@ for seed in (3,13,23):
             scores[r["step"]]=str(r["both"])
         lines.append("| "+" | ".join([kind,str(seed)]+[scores.get(i,"") for i in (30,600,2000,3000,4000)])+" |")
 lines += ["", "Fitting used unpaired source text. The 24 cases reuse the same endpoint template with different counters, bounds and start values. Training duration was fixed in advance. A final checkpoint records the result at the budget limit and does not establish convergence.", "",
-          "The [project log](PROJECT_LOG.md) records decisions, controls and interpretation. The [experiment notes](ENDPOINT_EXPERIMENT.md) describe the original pilot."]
+          "The [experiment notes](ENDPOINT_EXPERIMENT.md) describe the original pilot."]
 (out/"ENDPOINT_CHECKPOINTS.md").write_text("\n".join(lines)+"\n",encoding="utf8")
