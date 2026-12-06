@@ -1,0 +1,721 @@
+{
+  "train_python_shapes": 80,
+  "test_shapes_per_depth": 12,
+  "depths": [
+    2,
+    3
+  ],
+  "inputs": [
+    -2,
+    0,
+    1,
+    2,
+    4
+  ],
+  "results": {
+    "Python/static_teacher": [
+      {
+        "graphs": 12,
+        "exact_graphs": 10,
+        "edges": 309,
+        "correct_edges": 307,
+        "runs": 60,
+        "exact_traces": 56,
+        "exact_output": 56
+      },
+      {
+        "graphs": 12,
+        "exact_graphs": 1,
+        "edges": 517,
+        "correct_edges": 456,
+        "runs": 60,
+        "exact_traces": 27,
+        "exact_output": 27
+      }
+    ],
+    "Python/source_next_line": [
+      {
+        "graphs": 12,
+        "exact_graphs": 0,
+        "edges": 309,
+        "correct_edges": 195,
+        "runs": 60,
+        "exact_traces": 0,
+        "exact_output": 5
+      },
+      {
+        "graphs": 12,
+        "exact_graphs": 0,
+        "edges": 517,
+        "correct_edges": 297,
+        "runs": 60,
+        "exact_traces": 0,
+        "exact_output": 2
+      }
+    ],
+    "Python/exact": [
+      {
+        "graphs": 12,
+        "exact_graphs": 12,
+        "edges": 309,
+        "correct_edges": 309,
+        "runs": 60,
+        "exact_traces": 60,
+        "exact_output": 60
+      },
+      {
+        "graphs": 12,
+        "exact_graphs": 12,
+        "edges": 517,
+        "correct_edges": 517,
+        "runs": 60,
+        "exact_traces": 60,
+        "exact_output": 60
+      }
+    ],
+    "Java/static_teacher": [
+      {
+        "graphs": 12,
+        "exact_graphs": 10,
+        "edges": 309,
+        "correct_edges": 307,
+        "runs": 60,
+        "exact_traces": 56,
+        "exact_output": 56
+      },
+      {
+        "graphs": 12,
+        "exact_graphs": 1,
+        "edges": 517,
+        "correct_edges": 456,
+        "runs": 60,
+        "exact_traces": 27,
+        "exact_output": 27
+      }
+    ],
+    "Java/source_next_line": [
+      {
+        "graphs": 12,
+        "exact_graphs": 0,
+        "edges": 309,
+        "correct_edges": 195,
+        "runs": 60,
+        "exact_traces": 0,
+        "exact_output": 5
+      },
+      {
+        "graphs": 12,
+        "exact_graphs": 0,
+        "edges": 517,
+        "correct_edges": 297,
+        "runs": 60,
+        "exact_traces": 0,
+        "exact_output": 2
+      }
+    ],
+    "Java/exact": [
+      {
+        "graphs": 12,
+        "exact_graphs": 12,
+        "edges": 309,
+        "correct_edges": 309,
+        "runs": 60,
+        "exact_traces": 60,
+        "exact_output": 60
+      },
+      {
+        "graphs": 12,
+        "exact_graphs": 12,
+        "edges": 517,
+        "correct_edges": 517,
+        "runs": 60,
+        "exact_traces": 60,
+        "exact_output": 60
+      }
+    ]
+  },
+  "failed_python_edges": [
+    {
+      "program": 2,
+      "depth_group": 2,
+      "statement": 13,
+      "text": "if i < 2:",
+      "arm": "false",
+      "expected": 27,
+      "predicted": 12
+    },
+    {
+      "program": 5,
+      "depth_group": 2,
+      "statement": 9,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 14,
+      "predicted": 21
+    },
+    {
+      "program": 12,
+      "depth_group": 3,
+      "statement": 8,
+      "text": "a = a + b",
+      "arm": "next",
+      "expected": 19,
+      "predicted": 7
+    },
+    {
+      "program": 12,
+      "depth_group": 3,
+      "statement": 10,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 19,
+      "predicted": 8
+    },
+    {
+      "program": 13,
+      "depth_group": 3,
+      "statement": 24,
+      "text": "a = a + b",
+      "arm": "next",
+      "expected": 35,
+      "predicted": 23
+    },
+    {
+      "program": 13,
+      "depth_group": 3,
+      "statement": 28,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 35,
+      "predicted": 27
+    },
+    {
+      "program": 13,
+      "depth_group": 3,
+      "statement": 30,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 35,
+      "predicted": 28
+    },
+    {
+      "program": 13,
+      "depth_group": 3,
+      "statement": 6,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 22,
+      "predicted": 5
+    },
+    {
+      "program": 14,
+      "depth_group": 3,
+      "statement": 30,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 49,
+      "predicted": 29
+    },
+    {
+      "program": 14,
+      "depth_group": 3,
+      "statement": 33,
+      "text": "b = a + 1",
+      "arm": "next",
+      "expected": 49,
+      "predicted": 32
+    },
+    {
+      "program": 14,
+      "depth_group": 3,
+      "statement": 38,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 49,
+      "predicted": 37
+    },
+    {
+      "program": 14,
+      "depth_group": 3,
+      "statement": 41,
+      "text": "a = a + b",
+      "arm": "next",
+      "expected": 49,
+      "predicted": 40
+    },
+    {
+      "program": 14,
+      "depth_group": 3,
+      "statement": 46,
+      "text": "a = b + i",
+      "arm": "next",
+      "expected": 49,
+      "predicted": 45
+    },
+    {
+      "program": 14,
+      "depth_group": 3,
+      "statement": 27,
+      "text": "if a != b:",
+      "arm": "false",
+      "expected": 43,
+      "predicted": 26
+    },
+    {
+      "program": 14,
+      "depth_group": 3,
+      "statement": 12,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 27,
+      "predicted": 11
+    },
+    {
+      "program": 14,
+      "depth_group": 3,
+      "statement": 15,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 27,
+      "predicted": 14
+    },
+    {
+      "program": 14,
+      "depth_group": 3,
+      "statement": 23,
+      "text": "a = a + b",
+      "arm": "next",
+      "expected": 27,
+      "predicted": 22
+    },
+    {
+      "program": 15,
+      "depth_group": 3,
+      "statement": 11,
+      "text": "b = b - i",
+      "arm": "next",
+      "expected": 23,
+      "predicted": 10
+    },
+    {
+      "program": 15,
+      "depth_group": 3,
+      "statement": 4,
+      "text": "if b == i:",
+      "arm": "false",
+      "expected": 13,
+      "predicted": 3
+    },
+    {
+      "program": 16,
+      "depth_group": 3,
+      "statement": 5,
+      "text": "b = a + 1",
+      "arm": "next",
+      "expected": 22,
+      "predicted": 4
+    },
+    {
+      "program": 16,
+      "depth_group": 3,
+      "statement": 14,
+      "text": "a = b + i",
+      "arm": "next",
+      "expected": 22,
+      "predicted": 13
+    },
+    {
+      "program": 16,
+      "depth_group": 3,
+      "statement": 16,
+      "text": "a = a + b",
+      "arm": "next",
+      "expected": 22,
+      "predicted": 14
+    },
+    {
+      "program": 16,
+      "depth_group": 3,
+      "statement": 19,
+      "text": "b = a + 1",
+      "arm": "next",
+      "expected": 22,
+      "predicted": 18
+    },
+    {
+      "program": 17,
+      "depth_group": 3,
+      "statement": 14,
+      "text": "b = b - i",
+      "arm": "next",
+      "expected": 19,
+      "predicted": 13
+    },
+    {
+      "program": 17,
+      "depth_group": 3,
+      "statement": 16,
+      "text": "a = b + i",
+      "arm": "next",
+      "expected": 19,
+      "predicted": 14
+    },
+    {
+      "program": 18,
+      "depth_group": 3,
+      "statement": 34,
+      "text": "a = b + i",
+      "arm": "next",
+      "expected": 52,
+      "predicted": 33
+    },
+    {
+      "program": 18,
+      "depth_group": 3,
+      "statement": 32,
+      "text": "if n > i:",
+      "arm": "false",
+      "expected": 52,
+      "predicted": 31
+    },
+    {
+      "program": 18,
+      "depth_group": 3,
+      "statement": 37,
+      "text": "b = a + 1",
+      "arm": "next",
+      "expected": 52,
+      "predicted": 36
+    },
+    {
+      "program": 18,
+      "depth_group": 3,
+      "statement": 29,
+      "text": "if n > i:",
+      "arm": "false",
+      "expected": 36,
+      "predicted": 28
+    },
+    {
+      "program": 18,
+      "depth_group": 3,
+      "statement": 42,
+      "text": "a = b + i",
+      "arm": "next",
+      "expected": 52,
+      "predicted": 41
+    },
+    {
+      "program": 18,
+      "depth_group": 3,
+      "statement": 44,
+      "text": "b = a + 1",
+      "arm": "next",
+      "expected": 52,
+      "predicted": 42
+    },
+    {
+      "program": 18,
+      "depth_group": 3,
+      "statement": 19,
+      "text": "b = a + 1",
+      "arm": "next",
+      "expected": 28,
+      "predicted": 18
+    },
+    {
+      "program": 18,
+      "depth_group": 3,
+      "statement": 18,
+      "text": "if a >= 0:",
+      "arm": "false",
+      "expected": 28,
+      "predicted": 17
+    },
+    {
+      "program": 18,
+      "depth_group": 3,
+      "statement": 22,
+      "text": "a = a + b",
+      "arm": "next",
+      "expected": 28,
+      "predicted": 21
+    },
+    {
+      "program": 18,
+      "depth_group": 3,
+      "statement": 4,
+      "text": "if n > i:",
+      "arm": "false",
+      "expected": 21,
+      "predicted": 3
+    },
+    {
+      "program": 19,
+      "depth_group": 3,
+      "statement": 7,
+      "text": "a = a + b",
+      "arm": "next",
+      "expected": 24,
+      "predicted": 6
+    },
+    {
+      "program": 19,
+      "depth_group": 3,
+      "statement": 9,
+      "text": "a = a + b",
+      "arm": "next",
+      "expected": 24,
+      "predicted": 7
+    },
+    {
+      "program": 19,
+      "depth_group": 3,
+      "statement": 11,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 24,
+      "predicted": 9
+    },
+    {
+      "program": 19,
+      "depth_group": 3,
+      "statement": 15,
+      "text": "a = b + i",
+      "arm": "next",
+      "expected": 24,
+      "predicted": 14
+    },
+    {
+      "program": 19,
+      "depth_group": 3,
+      "statement": 20,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 24,
+      "predicted": 19
+    },
+    {
+      "program": 20,
+      "depth_group": 3,
+      "statement": 5,
+      "text": "b = b - i",
+      "arm": "next",
+      "expected": 18,
+      "predicted": 4
+    },
+    {
+      "program": 20,
+      "depth_group": 3,
+      "statement": 10,
+      "text": "b = a + 1",
+      "arm": "next",
+      "expected": 18,
+      "predicted": 9
+    },
+    {
+      "program": 20,
+      "depth_group": 3,
+      "statement": 14,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 18,
+      "predicted": 13
+    },
+    {
+      "program": 21,
+      "depth_group": 3,
+      "statement": 45,
+      "text": "b = b - i",
+      "arm": "next",
+      "expected": 61,
+      "predicted": 44
+    },
+    {
+      "program": 21,
+      "depth_group": 3,
+      "statement": 48,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 61,
+      "predicted": 47
+    },
+    {
+      "program": 21,
+      "depth_group": 3,
+      "statement": 50,
+      "text": "b = a + 1",
+      "arm": "next",
+      "expected": 61,
+      "predicted": 48
+    },
+    {
+      "program": 21,
+      "depth_group": 3,
+      "statement": 55,
+      "text": "a = b + i",
+      "arm": "next",
+      "expected": 61,
+      "predicted": 54
+    },
+    {
+      "program": 21,
+      "depth_group": 3,
+      "statement": 57,
+      "text": "b = a + 1",
+      "arm": "next",
+      "expected": 61,
+      "predicted": 55
+    },
+    {
+      "program": 21,
+      "depth_group": 3,
+      "statement": 17,
+      "text": "a = a + b",
+      "arm": "next",
+      "expected": 42,
+      "predicted": 16
+    },
+    {
+      "program": 21,
+      "depth_group": 3,
+      "statement": 19,
+      "text": "a = b + i",
+      "arm": "next",
+      "expected": 42,
+      "predicted": 17
+    },
+    {
+      "program": 21,
+      "depth_group": 3,
+      "statement": 23,
+      "text": "a = b + i",
+      "arm": "next",
+      "expected": 42,
+      "predicted": 22
+    },
+    {
+      "program": 21,
+      "depth_group": 3,
+      "statement": 25,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 42,
+      "predicted": 23
+    },
+    {
+      "program": 21,
+      "depth_group": 3,
+      "statement": 35,
+      "text": "a = b + i",
+      "arm": "next",
+      "expected": 42,
+      "predicted": 34
+    },
+    {
+      "program": 21,
+      "depth_group": 3,
+      "statement": 38,
+      "text": "b = b - i",
+      "arm": "next",
+      "expected": 42,
+      "predicted": 37
+    },
+    {
+      "program": 21,
+      "depth_group": 3,
+      "statement": 28,
+      "text": "b = b - i",
+      "arm": "next",
+      "expected": 34,
+      "predicted": 27
+    },
+    {
+      "program": 21,
+      "depth_group": 3,
+      "statement": 4,
+      "text": "if n > i:",
+      "arm": "false",
+      "expected": 27,
+      "predicted": 3
+    },
+    {
+      "program": 22,
+      "depth_group": 3,
+      "statement": 36,
+      "text": "a = a + b",
+      "arm": "next",
+      "expected": 59,
+      "predicted": 35
+    },
+    {
+      "program": 22,
+      "depth_group": 3,
+      "statement": 39,
+      "text": "b = b - i",
+      "arm": "next",
+      "expected": 59,
+      "predicted": 38
+    },
+    {
+      "program": 22,
+      "depth_group": 3,
+      "statement": 41,
+      "text": "a = a - i",
+      "arm": "next",
+      "expected": 59,
+      "predicted": 39
+    },
+    {
+      "program": 22,
+      "depth_group": 3,
+      "statement": 56,
+      "text": "a = a + b",
+      "arm": "next",
+      "expected": 59,
+      "predicted": 55
+    },
+    {
+      "program": 22,
+      "depth_group": 3,
+      "statement": 55,
+      "text": "if a >= 0:",
+      "arm": "false",
+      "expected": 59,
+      "predicted": 54
+    },
+    {
+      "program": 22,
+      "depth_group": 3,
+      "statement": 21,
+      "text": "if a != b:",
+      "arm": "false",
+      "expected": 43,
+      "predicted": 20
+    },
+    {
+      "program": 22,
+      "depth_group": 3,
+      "statement": 18,
+      "text": "b = a + 1",
+      "arm": "next",
+      "expected": 21,
+      "predicted": 17
+    }
+  ],
+  "failing_sources": {
+    "2": "a = 1\nb = 3\ni = 0\nwhile i < n:\n  if n > i:\n    a = b + i\n  else:\n    if a >= 0:\n      a = a + b\n    else:\n      a = b + i\n      a = a + b\n  if b == i:\n    if i < 2:\n      a = b + i\n  else:\n    if b == i:\n      b = b - i\n      a = a + b\n    else:\n      a = b + i\n      a = a - i\n    if a >= 0:\n      a = a + b\n      a = a - i\n    else:\n      b = a + 1\n  i = i + 1\nif n > i:\n  a = b + i\n  b = a + 1\nelse:\n  b = a + 1\n  b = b - i\na = a + b\nprint(a + b)",
+    "5": "a = 1\nb = 3\ni = 0\nwhile i < n:\n  if n > i:\n    if b == i:\n      b = a + 1\n    else:\n      a = a - i\n    a = a - i\n  else:\n    if n > i:\n      a = a - i\n      a = a + b\n  i = i + 1\nif a != b:\n  b = a + 1\n  b = a + 1\nelse:\n  a = a - i\n  b = a + 1\nprint(a + b)",
+    "12": "a = 1\nb = 3\ni = 0\nwhile i < n:\n  if n > i:\n    if b == i:\n      if i < 2:\n        a = b + i\n      a = a + b\n    else:\n      a = a - i\n  else:\n    if b == i:\n      if a >= 0:\n        a = b + i\n      else:\n        b = b - i\n        a = b + i\n      a = a - i\n  a = b + i\n  i = i + 1\na = a + b\nprint(a + b)",
+    "13": "a = 1\nb = 3\ni = 0\nwhile i < n:\n  if n > i:\n    b = b - i\n    a = a - i\n  else:\n    if i < 2:\n      if a >= 0:\n        a = a - i\n    else:\n      if a != b:\n        b = b - i\n        b = a + 1\n      else:\n        a = a - i\n      if i < 2:\n        b = a + 1\n      else:\n        a = b + i\n    b = b - i\n  if a >= 0:\n    if i < 2:\n      a = a + b\n  else:\n    if b == i:\n      if a >= 0:\n        a = a - i\n      else:\n        a = a - i\n    else:\n      if i < 2:\n        a = a + b\n        a = a + b\n  i = i + 1\nif i < 2:\n  b = b - i\nprint(a + b)",
+    "14": "a = 1\nb = 3\ni = 0\nwhile i < n:\n  if b == i:\n    a = a + b\n    if a != b:\n      if a >= 0:\n        a = b + i\n      else:\n        b = b - i\n      if n > i:\n        a = a - i\n      else:\n        b = b - i\n        a = a - i\n    else:\n      if n > i:\n        a = a + b\n        a = a + b\n      else:\n        b = b - i\n      if i < 2:\n        a = a + b\n      else:\n        b = b - i\n        a = a - i\n  if a != b:\n    if b == i:\n      if a != b:\n        a = a - i\n      else:\n        b = b - i\n        b = a + 1\n    else:\n      b = a + 1\n      if b == i:\n        b = a + 1\n        a = a - i\n      else:\n        a = b + i\n        a = a + b\n  else:\n    if n > i:\n      if n > i:\n        a = b + i\n        a = b + i\n      else:\n        a = a + b\n  i = i + 1\nb = b - i\nprint(a + b)",
+    "15": "a = 1\nb = 3\ni = 0\nwhile i < n:\n  if b == i:\n    if n > i:\n      b = b - i\n      if a != b:\n        b = a + 1\n      else:\n        a = a + b\n    b = b - i\n  else:\n    a = b + i\n    if n > i:\n      if b == i:\n        a = a + b\n        a = a - i\n      else:\n        a = b + i\n      if b == i:\n        b = b - i\n        b = a + 1\n  i = i + 1\nb = a + 1\nprint(a + b)",
+    "16": "a = 1\nb = 3\ni = 0\nwhile i < n:\n  if n > i:\n    b = a + 1\n  else:\n    if a >= 0:\n      if b == i:\n        a = b + i\n        a = a + b\n      else:\n        a = a - i\n      if i < 2:\n        a = b + i\n      else:\n        a = a + b\n    else:\n      if i < 2:\n        b = a + 1\n      else:\n        b = b - i\n  i = i + 1\nif n > i:\n  a = a + b\na = a + b\nprint(a + b)",
+    "17": "a = 1\nb = 3\ni = 0\nwhile i < n:\n  a = b + i\n  if a >= 0:\n    if n > i:\n      if b == i:\n        a = a - i\n        a = a + b\n      else:\n        a = a - i\n      if i < 2:\n        b = a + 1\n        b = b - i\n      else:\n        a = b + i\n    else:\n      b = a + 1\n  i = i + 1\nb = a + 1\na = b + i\nprint(a + b)",
+    "18": "a = 1\nb = 3\ni = 0\nwhile i < n:\n  if n > i:\n    if i < 2:\n      if n > i:\n        a = a - i\n      else:\n        a = a + b\n      if i < 2:\n        a = b + i\n      else:\n        b = a + 1\n    if a != b:\n      a = a - i\n    else:\n      a = a - i\n      if a >= 0:\n        b = a + 1\n  else:\n    if i < 2:\n      a = a + b\n    else:\n      b = a + 1\n      if b == i:\n        b = b - i\n        b = b - i\n  if a != b:\n    if n > i:\n      if n > i:\n        b = a + 1\n      if n > i:\n        a = a - i\n        a = b + i\n    else:\n      a = a - i\n      b = a + 1\n  else:\n    if a != b:\n      if b == i:\n        a = a - i\n        a = b + i\n      else:\n        b = a + 1\n    else:\n      if a != b:\n        a = a + b\n        a = a + b\n      else:\n        a = a - i\n      a = a - i\n  i = i + 1\nif a != b:\n  b = b - i\n  a = a + b\nelse:\n  b = a + 1\n  a = a + b\nif a != b:\n  a = a + b\nelse:\n  a = b + i\nprint(a + b)",
+    "19": "a = 1\nb = 3\ni = 0\nwhile i < n:\n  if b == i:\n    if a >= 0:\n      if a != b:\n        a = a + b\n      else:\n        a = a + b\n    else:\n      a = a - i\n  else:\n    b = a + 1\n    if n > i:\n      a = b + i\n    else:\n      b = a + 1\n      if n > i:\n        b = b - i\n        a = a - i\n      else:\n        b = b - i\n        a = a - i\n  i = i + 1\nif b == i:\n  a = b + i\n  b = b - i\nprint(a + b)",
+    "20": "a = 1\nb = 3\ni = 0\nwhile i < n:\n  if a >= 0:\n    b = b - i\n  else:\n    if b == i:\n      if n > i:\n        a = b + i\n      b = a + 1\n    else:\n      b = a + 1\n      if a >= 0:\n        a = a - i\n      else:\n        a = b + i\n        a = a - i\n  if n > i:\n    a = a - i\n  i = i + 1\nif i < 2:\n  b = b - i\n  b = a + 1\na = a + b\nprint(a + b)",
+    "21": "a = 1\nb = 3\ni = 0\nwhile i < n:\n  if n > i:\n    if n > i:\n      if i < 2:\n        b = b - i\n        b = a + 1\n      b = b - i\n    else:\n      a = a - i\n    if a != b:\n      if a != b:\n        a = b + i\n        b = a + 1\n      if b == i:\n        a = a + b\n      else:\n        a = b + i\n    else:\n      b = a + 1\n      if a >= 0:\n        a = b + i\n      else:\n        a = a - i\n  else:\n    if n > i:\n      b = b - i\n    else:\n      b = b - i\n      if n > i:\n        a = a - i\n        b = b - i\n    if b == i:\n      a = b + i\n    else:\n      if i < 2:\n        b = b - i\n      else:\n        b = b - i\n        a = a + b\n  if b == i:\n    b = b - i\n    if a >= 0:\n      b = b - i\n    else:\n      if i < 2:\n        a = a - i\n      else:\n        b = a + 1\n  else:\n    a = a + b\n    if i < 2:\n      if i < 2:\n        a = b + i\n      else:\n        b = a + 1\n    else:\n      if a >= 0:\n        b = b - i\n  i = i + 1\nif a != b:\n  a = a - i\nprint(a + b)",
+    "22": "a = 1\nb = 3\ni = 0\nwhile i < n:\n  if i < 2:\n    if n > i:\n      if a >= 0:\n        b = a + 1\n      else:\n        b = b - i\n        a = b + i\n      if a != b:\n        a = a + b\n      else:\n        b = b - i\n        b = b - i\n    if n > i:\n      if b == i:\n        b = a + 1\n      else:\n        b = b - i\n  if a != b:\n    if a != b:\n      if a >= 0:\n        a = a - i\n      else:\n        a = a + b\n        a = a + b\n      if i < 2:\n        a = a - i\n        a = a + b\n    else:\n      if n > i:\n        a = b + i\n    if a != b:\n      if a != b:\n        a = a + b\n      else:\n        b = b - i\n        b = b - i\n    else:\n      a = a - i\n  else:\n    if a != b:\n      a = a - i\n      if n > i:\n        a = b + i\n        a = a - i\n      else:\n        b = b - i\n    if a != b:\n      if b == i:\n        a = a - i\n      else:\n        b = b - i\n      if a >= 0:\n        a = a + b\n    else:\n      a = b + i\n  i = i + 1\nif n > i:\n  b = b - i\nprint(a + b)"
+  }
+}

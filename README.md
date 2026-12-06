@@ -109,3 +109,11 @@ A pairwise logistic ranker fits two features (identifier equality and relative w
     python -m neural_ir.check_join_placement
 
 A two-feature logistic gate is fitted on 400 synthetic straight-line prefix/continuation examples per seed. Training labels come from tracking one perturbed source binding through a shared continuation. At evaluation the compiler supplies a loop-body control-flow graph, compares predecessor definition identities, and propagates downstream uses backwards with the fitted dependency rule. The gate scores variable/boundary pairs inside the loop body; the existing selector supplies operands for emitted joins. The loop header and its carried state remain separately inferred. Hand-audited placement, native outputs, and no-join, differing-definitions-only and exact symbolic controls are reported in [placement measurements](outputs/join-placement.json).
+
+### Predicting executable paths from source
+
+    python -m neural_ir.check_source_paths
+
+The standalone path experiment takes generated Python or Java snippets with assignments, nested if/else, one counted while loop and a final print. A lexer supplies statement categories and indentation/brace depth. A decision tree ranks candidate statement destinations from positions, relative depths and lexical markers between the statements. Each prediction becomes a program-counter update. Branch outcomes and statement arithmetic are supplied. The model receives no parsed successor edges at inference.
+
+Training uses 80 Python program shapes. The static-teacher arm gets successor labels from the synthetic program generator; the source-only control predicts the next executable line in textual order. Evaluation uses 24 unseen shapes rendered in both languages and five integer inputs. Instrumented CPython and JVM runs supply reference traces, including guard outcomes. Graph structure and formatting are normalized, so the two language renderings are paired checks. See [scores and failed edge examples](outputs/source-paths.json). Install scikit-learn and NumPy and use a Java runtime with source-file mode (or pass --java).
