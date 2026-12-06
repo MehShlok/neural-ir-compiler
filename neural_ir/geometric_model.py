@@ -30,25 +30,34 @@ def features(form):
             for pos in range(WIDTH) for ch in ALPHABET]
 
 
-def fit(rows, seed):
+def initialize(seed):
     torch.manual_seed(seed)
     x = torch.tensor([features(form) for form in FORMS])
     encoder = nn.Sequential(nn.Linear(x.shape[1], 16), nn.Tanh(), nn.Linear(16, 4))
     basis = nn.Parameter(torch.randn(4, 2))
-    optimizer = torch.optim.Adam([*encoder.parameters(), basis], lr=0.016)
+    return encoder, basis
+
+
+def train_stage(rows, encoder, basis, steps=600, adapt_basis=True):
+    active = [form for form in FORMS if any(row[0] == form for row in rows)]
+    x = torch.tensor([features(form) for form in active])
+    parameters = list(encoder.parameters())
+    if adapt_basis:
+        parameters.append(basis)
+    optimizer = torch.optim.Adam(parameters, lr=0.016)
     counts = Counter()
     for form, _, delta, count in rows:
-        counts[FORMS.index(form), -delta] += count
+        counts[active.index(form), -delta] += count
     totals = [sum(n for (i, _), n in counts.items() if i == j) for j in range(3)]
     idx = [i for i, _ in counts]
     observations = torch.tensor([k for _, k in counts])
     weights = torch.tensor([n / totals[i] for (i, _), n in counts.items()])
     # The lower tail estimates the tightest directly observed array boundary.
     # Equal weight per spelling avoids drowning the six inclusive observations.
-    for epoch in range(600):
-        if epoch == 450:
+    for epoch in range(steps):
+        if epoch == steps * 3 // 4:
             optimizer.param_groups[0]["lr"] = 0.002
-        directions = torch.linalg.qr(basis).Q
+        directions = torch.linalg.qr(basis if adapt_basis else basis.detach()).Q
         vectors = encoder(x)
         coordinates = vectors @ directions
         residual = observations - coordinates[idx, 1]
@@ -58,6 +67,12 @@ def fit(rows, seed):
         optimizer.zero_grad()
         loss.backward()
         optimizer.step()
+
+
+def fit(rows, seed):
+    encoder, basis = initialize(seed)
+    train_stage(rows, encoder, basis)
+    x = torch.tensor([features(form) for form in FORMS])
     with torch.no_grad():
         directions = torch.linalg.qr(basis).Q
         coords = encoder(x) @ directions
