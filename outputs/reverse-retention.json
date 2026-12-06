@@ -1,0 +1,1687 @@
+[
+  {
+    "seed": 7,
+    "pretraining_forms": [
+      "<",
+      "<="
+    ],
+    "initial": {
+      "range": 48,
+      "<": 48,
+      "<=": 14
+    },
+    "trained": {
+      "range": 48,
+      "<": 48,
+      "<=": 48
+    },
+    "checkpoints": [
+      {
+        "python_examples": 1,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 2,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 4,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 8,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 16,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 19,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 17,
+    "pretraining_forms": [
+      "<",
+      "<="
+    ],
+    "initial": {
+      "range": 48,
+      "<": 48,
+      "<=": 14
+    },
+    "trained": {
+      "range": 48,
+      "<": 48,
+      "<=": 48
+    },
+    "checkpoints": [
+      {
+        "python_examples": 1,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 2,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 4,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 8,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 16,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 19,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 29,
+    "pretraining_forms": [
+      "<",
+      "<="
+    ],
+    "initial": {
+      "range": 48,
+      "<": 48,
+      "<=": 14
+    },
+    "trained": {
+      "range": 48,
+      "<": 48,
+      "<=": 48
+    },
+    "checkpoints": [
+      {
+        "python_examples": 1,
+        "exact": {
+          "no_replay": {
+            "range": 14,
+            "<": 48,
+            "<=": 48
+          },
+          "anchor_replay": {
+            "range": 14,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 14,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 14,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 2,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 4,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 8,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 16,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 19,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 41,
+    "pretraining_forms": [
+      "<",
+      "<="
+    ],
+    "initial": {
+      "range": 48,
+      "<": 48,
+      "<=": 14
+    },
+    "trained": {
+      "range": 48,
+      "<": 48,
+      "<=": 48
+    },
+    "checkpoints": [
+      {
+        "python_examples": 1,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 2,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 4,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 8,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 16,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 19,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 53,
+    "pretraining_forms": [
+      "<",
+      "<="
+    ],
+    "initial": {
+      "range": 48,
+      "<": 48,
+      "<=": 14
+    },
+    "trained": {
+      "range": 48,
+      "<": 48,
+      "<=": 14
+    },
+    "checkpoints": [
+      {
+        "python_examples": 1,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 2,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 4,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 8,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 16,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 19,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 48,
+            "<=": 48
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 7,
+    "pretraining_forms": [
+      "<="
+    ],
+    "initial": {
+      "range": 48,
+      "<": 48,
+      "<=": 14
+    },
+    "trained": {
+      "range": 14,
+      "<": 14,
+      "<=": 48
+    },
+    "checkpoints": [
+      {
+        "python_examples": 1,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 2,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 4,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 8,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 16,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 19,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 17,
+    "pretraining_forms": [
+      "<="
+    ],
+    "initial": {
+      "range": 48,
+      "<": 48,
+      "<=": 14
+    },
+    "trained": {
+      "range": 48,
+      "<": 14,
+      "<=": 48
+    },
+    "checkpoints": [
+      {
+        "python_examples": 1,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 2,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 4,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 8,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 16,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 19,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 29,
+    "pretraining_forms": [
+      "<="
+    ],
+    "initial": {
+      "range": 48,
+      "<": 48,
+      "<=": 14
+    },
+    "trained": {
+      "range": 48,
+      "<": 14,
+      "<=": 48
+    },
+    "checkpoints": [
+      {
+        "python_examples": 1,
+        "exact": {
+          "no_replay": {
+            "range": 14,
+            "<": 14,
+            "<=": 48
+          },
+          "anchor_replay": {
+            "range": 14,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 14,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 14,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 2,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 4,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 8,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 16,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 19,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 41,
+    "pretraining_forms": [
+      "<="
+    ],
+    "initial": {
+      "range": 48,
+      "<": 48,
+      "<=": 14
+    },
+    "trained": {
+      "range": 14,
+      "<": 14,
+      "<=": 48
+    },
+    "checkpoints": [
+      {
+        "python_examples": 1,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 2,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 4,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 8,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 16,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 19,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      }
+    ]
+  },
+  {
+    "seed": 53,
+    "pretraining_forms": [
+      "<="
+    ],
+    "initial": {
+      "range": 48,
+      "<": 48,
+      "<=": 14
+    },
+    "trained": {
+      "range": 14,
+      "<": 14,
+      "<=": 48
+    },
+    "checkpoints": [
+      {
+        "python_examples": 1,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 2,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 4,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 8,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 16,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      },
+      {
+        "python_examples": 19,
+        "exact": {
+          "no_replay": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "anchor_replay": {
+            "range": 48,
+            "<": 14,
+            "<=": 48
+          },
+          "scratch": {
+            "range": 48,
+            "<": 48,
+            "<=": 14
+          },
+          "statistical": {
+            "range": 48,
+            "<": 0,
+            "<=": 48
+          }
+        }
+      }
+    ]
+  }
+]
