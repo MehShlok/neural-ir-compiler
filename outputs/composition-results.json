@@ -1,0 +1,47 @@
+{
+  "inputs": [
+    -5,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    5,
+    9
+  ],
+  "families": [
+    "Sum of squares",
+    "Sum of cubes",
+    "Product of shifted counters",
+    "Subtract squared differences",
+    "Sum adjacent products",
+    "Nested noncommutative update",
+    "Carry plus runtime input",
+    "Double through a temporary"
+  ],
+  "training_reduction_programs": 0,
+  "arms": {
+    "source_only_primitive_readout": {
+      "exact": {
+        "Python": 72,
+        "Java": 72
+      },
+      "swapped_vector_mismatches": 74,
+      "discarded_update_mismatches": 90
+    },
+    "example_derived_rules": {
+      "exact": {
+        "Python": 72,
+        "Java": 72
+      },
+      "swapped_vector_mismatches": 74,
+      "discarded_update_mismatches": 90
+    }
+  },
+  "numeric_examples_per_operation": [
+    33,
+    33,
+    15
+  ]
+}
