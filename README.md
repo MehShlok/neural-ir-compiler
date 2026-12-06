@@ -45,3 +45,7 @@ The structured endpoint adapter estimates offsets from indexing patterns in CPyt
 ## Attribution
 
 The original project material is distributed under the [Neural IR Attribution and Citation License](LICENSE). Cite the project contributors, original repository URL and revision used. See [CITATION.cff](CITATION.cff). External dependencies, CPython and OpenJDK sources, and the upstream vec2vec and unpaired-rosetta projects retain their own licenses. Extracted source evidence can be regenerated locally using neural_ir.index_evidence and neural_ir.allocation_evidence.
+
+## Browser demo
+
+Open [the loop explorer](docs/index.html) in a browser to edit and compare two counted loops. GitHub Pages can serve the docs directory directly.

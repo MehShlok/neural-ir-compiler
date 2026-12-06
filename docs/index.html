@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Neural IR · Loop explorer</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><strong>Neural IR</strong><span>Compiler prototype</span></header>
+<h1>Two loops, one interpreter.</h1>
+<p>Edit a Python loop and a Java loop to see how each becomes an executable sequence of operations. Both use the same input <code>n</code>.</p>
+<form id="demo">
+<div class="editors"><label>Python<textarea id="python" spellcheck="false" rows="5">for i in range(1, n + 1):
+    print(i)</textarea></label>
+<label>Java<textarea id="java" spellcheck="false" rows="5">for (int i = 1; i &lt;= n; i++) {
+    System.out.println(i);
+}</textarea></label></div>
+<div class="controls"><label>Input n <input id="bound" type="number" value="10" required step="1" min="-1000000" max="1000000"></label><button>Run both loops</button></div>
+</form>
+<section aria-live="polite"><h2 id="status">Execution</h2><div class="editors" id="results"></div></section>
+<details><summary>How does it work?</summary><p>The browser adapter reads ascending integer loops that print their counter. Use a literal start and an endpoint of n plus or minus an optional integer. Try changing Java’s ≤ comparison (written &lt;=) to &lt; and run again.</p><p>The adapter uses three offsets estimated from indexing examples in Python and Java library source. It converts each endpoint to an exclusive stop. A small interpreter then initializes, compares, prints, increments and repeats. The neural encoder experiments are separate from this executable model.</p></details>
+<footer>Neural IR project contributors</footer>
+</main><script src="engine.js"></script><script src="app.js"></script></body></html>
